@@ -1,0 +1,48 @@
+/* Design tokens. Temporary values: once the design is final, only this file changes.
+   light-dark(light, dark) picks a color based on the color-scheme set in global.css. */
+@theme {
+  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-canvas: light-dark(#f5f6fb, #0d1020);
+  --color-surface: light-dark(#ffffff, #161a2f);
+  --color-sunken: light-dark(#eef0fa, #12162a);
+  --color-line: light-dark(#e4e7f1, #262b45);
+  --color-track: light-dark(#d5d9e8, #3d4570);
+
+  --color-ink: light-dark(#151a2d, #e9ecf8);
+  --color-muted: light-dark(#5d6580, #a3abc7);
+  --color-faint: light-dark(#646b85, #8e96b4);
+
+  --color-primary: light-dark(#4f46e5, #818cf8);
+  --color-primary-2: light-dark(#7c3aed, #a78bfa);
+  --color-primary-soft: light-dark(#eef0ff, #1e2246);
+  --color-on-primary: light-dark(#ffffff, #0d1020);
+
+  --color-ok: light-dark(#15803d, #4ade80);
+  --color-ok-soft: light-dark(#e8f7ee, #12291d);
+  --color-warn: light-dark(#a1500a, #fbbf24);
+  --color-warn-soft: light-dark(#fdf3e2, #2d2412);
+  --color-bad: light-dark(#b91c1c, #f87171);
+  --color-bad-soft: light-dark(#fdecec, #301617);
+
+  --container-page: 1040px;
+  --radius-card: 16px;
+  --shadow-card:
+    0 1px 2px light-dark(rgb(20 24 50 / 0.04), rgb(0 0 0 / 0.3)),
+    0 8px 24px light-dark(rgb(20 24 50 / 0.06), rgb(0 0 0 / 0.25));
+
+  --shadow-popover: 0 12px 40px light-dark(rgb(10 14 40 / 0.18), rgb(0 0 0 / 0.55));
+  --shadow-bar: 0 6px 20px light-dark(rgb(20 24 50 / 0.06), rgb(0 0 0 / 0.35));
+
+  --animate-pop-in: pop-in 0.2s var(--ease-out-soft) both;
+  @keyframes pop-in {
+    from { opacity: 0; transform: translateY(-4px) scale(0.97); }
+  }
+
+  --animate-scan: scan 1s cubic-bezier(0.45, 0, 0.55, 1) infinite;
+  @keyframes scan {
+    to { top: 100%; }
+  }
+
+  --ease-out-soft: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
