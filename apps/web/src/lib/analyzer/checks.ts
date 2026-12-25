@@ -1,3 +1,4 @@
+import { findEmails, findLinkedin, findPhones } from "./contact";
 import { ACTION_PHRASES, ACTION_PHRASES_FOLDED } from "./data/verbs";
 import type { CvSections } from "./sections";
 import { countMatches, fold } from "./text";
@@ -10,9 +11,6 @@ const REQUIRED_SECTIONS: SectionId[] = ["summary", "experience", "education", "s
 
 const UNUSUAL_CHARACTERS = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{E000}-\u{F8FF}\u{FFFD}]/gu;
 const GENERIC_FILE_NAME = /^(cv|resume|özgeçmiş|ozgecmis|document|untitled|adsız|belge|scan|tarama)[\s_\-\d()]*\.\w+$/i;
-const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/;
-const PHONE = /(\+?\d[\d\s().-]{8,}\d)/;
-const LINKEDIN = /linkedin\.com\/in\//i;
 const DATES = /\b((0?[1-9]|1[0-2])[./](19|20)\d{2}|(19|20)\d{2})\b/g;
 /** Percentages, money and counts of people. The Turkish nouns may carry a suffix ("200 kullanıcıya"). */
 const METRICS =
@@ -77,10 +75,10 @@ export function structureChecks(cv: CvDocument, sections: CvSections, wordCount:
   const isReadable = wordCount >= MIN_READABLE_WORDS;
   const checks: Check[] = [];
 
-  const hasLinkedin = LINKEDIN.test(cv.text);
+  const hasLinkedin = findLinkedin(cv.text).length > 0;
   const missingContact: ("email" | "phone")[] = [];
-  if (!EMAIL.test(cv.text)) missingContact.push("email");
-  if (!PHONE.test(cv.text)) missingContact.push("phone");
+  if (!findEmails(cv.text).length) missingContact.push("email");
+  if (!findPhones(cv.text).length) missingContact.push("phone");
   const contactStatus = passOr(!missingContact.length, missingContact.length === 2 ? "fail" : "warn");
   checks.push(check("structure", "contact", contactStatus, 12, { hasLinkedin, missing: missingContact }));
   if (!hasLinkedin && isReadable) checks.push(check("structure", "linkedin", "warn", 2, {}));

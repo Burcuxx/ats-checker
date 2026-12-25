@@ -24,11 +24,11 @@ export function ScoreCard({ result, messages }: ScoreCardProps) {
   ].filter(Boolean);
 
   return (
-    <Card className="grid items-center gap-7 min-[760px]:grid-cols-[180px_1fr_1fr]">
+    <Card className="grid break-inside-avoid items-center gap-7 min-[760px]:grid-cols-[180px_1fr_1fr] print:grid-cols-[160px_1fr_1fr]">
       <div className="mx-auto">
         <ScoreGauge label={messages.scoreLabel} value={score} tone={level} />
       </div>
-      <div className="text-center min-[760px]:text-left">
+      <div className="text-center min-[760px]:text-left print:text-left">
         <Badge tone={level}>{levels[level]}</Badge>
         <h3 className="mt-2 mb-1 text-2xl font-bold tracking-tight text-balance">{verdicts[level]}</h3>
         <p className="text-muted">{facts.join(" · ")}</p>

@@ -12,6 +12,13 @@ export function formatFileSize(megabytes: number, locale: Locale): string {
   return kilobytes < 1024 ? `${Math.max(1, kilobytes)} KB` : `${formatDecimal(megabytes, locale)} MB`;
 }
 
+/** "December 23, 2026" in English, "23 Aralık 2026" in Turkish. */
+export const formatDate = (date: Date, locale: Locale) => date.toLocaleDateString(locale, { dateStyle: "long" });
+
+/** "Ada_CV.pdf" → "Ada_CV - ATS report December 23, 2026" */
+export const reportFileName = (title: string, date: string, cvName?: string) =>
+  `${cvName ? `${cvName.replace(/\.[^.]+$/, "")} - ` : ""}${title} ${date}`;
+
 const MAX_LISTED = 5;
 
 /** "React, Docker, SQL +4" */

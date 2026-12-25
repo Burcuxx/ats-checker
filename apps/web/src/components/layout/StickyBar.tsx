@@ -17,7 +17,7 @@ export function StickyBar({ children }: { children: ReactNode }) {
   return (
     <header
       className={cn(
-        "sticky top-0 z-30 border-b transition-[background-color,border-color,box-shadow] duration-300 ease-out-soft",
+        "sticky top-0 z-30 border-b print:hidden transition-[background-color,border-color,box-shadow] duration-300 ease-out-soft",
         isScrolled
           ? "border-line bg-canvas/85 shadow-bar backdrop-blur-md backdrop-saturate-115"
           : "border-transparent",

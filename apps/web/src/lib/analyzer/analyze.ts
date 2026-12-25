@@ -3,6 +3,7 @@ import { contentChecks, earnedRatio, formatChecks, MIN_READABLE_WORDS, missingJo
 import { matchKeywords } from "./keywords";
 import { checkRequirements } from "./requirements";
 import { splitSections } from "./sections";
+import { annotateLines } from "./text-lines";
 import { detectTextLanguage, splitWords } from "./text";
 import type { AnalysisResult, Check, CvDocument } from "./types";
 
@@ -30,7 +31,11 @@ export function analyzeCv(document: CvDocument, jobAd = "", now = new Date()): A
   const wordCount = splitWords(text).length;
   const sections = splitSections(text);
   const language = detectTextLanguage(text);
-  const bullets = extractBullets(sections).map((bullet) => ({ text: bullet, issues: judgeBullet(bullet, language) }));
+  const foundBullets = extractBullets(sections).map((bullet) => ({
+    ...bullet,
+    issues: judgeBullet(bullet.text, language),
+  }));
+  const bullets = foundBullets.map(({ text, issues }) => ({ text, issues }));
 
   const format = formatChecks(document, wordCount);
   const structure = structureChecks(document, sections, wordCount);
@@ -39,8 +44,8 @@ export function analyzeCv(document: CvDocument, jobAd = "", now = new Date()): A
 
   const rawScore = weightedScore(checks);
   const cvScore = wordCount < MIN_READABLE_WORDS ? Math.min(rawScore, UNREADABLE_MAX_SCORE) : rawScore;
-  const keywords = hasJobAd ? matchKeywords(jobAd, text) : null;
-  const keywordScore = keywords?.percent ?? null;
+  const { cvForms, ...keywords } = matchKeywords(jobAd, text);
+  const keywordScore = hasJobAd ? keywords.percent : null;
 
   return {
     document,
@@ -55,7 +60,11 @@ export function analyzeCv(document: CvDocument, jobAd = "", now = new Date()): A
     },
     checks,
     bullets,
-    keywords,
+    keywords: hasJobAd ? keywords : null,
     requirements: hasJobAd ? checkRequirements({ jobAd, cvText: text, sections, now }) : null,
+    textLines: annotateLines(text, {
+      weakLines: foundBullets.filter(({ issues }) => issues.length > 0).flatMap(({ lineIndexes }) => lineIndexes),
+      keywordForms: cvForms,
+    }),
   };
 }

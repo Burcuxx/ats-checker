@@ -84,6 +84,17 @@ export type KeywordMatch = {
   percent: number | null;
 };
 
+/** A piece of a line, marked when it is something the analysis found. */
+export type TextPart = { text: string; mark: "keyword" | "contact" | null };
+
+/** A line of the text that was read from the CV. Empty lines are left out. */
+export type TextLine = {
+  kind: "heading" | "weakBullet" | "text";
+  /** True when there is an empty line before this one. */
+  afterGap: boolean;
+  parts: TextPart[];
+};
+
 export type AnalysisResult = {
   document: CvDocument;
   wordCount: number;
@@ -94,4 +105,6 @@ export type AnalysisResult = {
   /** Null when no job ad was given. */
   keywords: KeywordMatch | null;
   requirements: Requirement[] | null;
+  /** The CV as an ATS reads it. */
+  textLines: TextLine[];
 };

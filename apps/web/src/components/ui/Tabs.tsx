@@ -5,11 +5,10 @@ import { segmentedItem, segmentedSelected, segmentedTrack } from "./segmented-st
 
 type Tab<T extends string> = {
   value: T;
-  label: string;
-  /** Number of items inside; hidden when 0. */
-  count: number;
-  /** What the number means, for screen readers: "9 missing". */
-  countLabel: string;
+  /** The short label is used on phones. */
+  label: { long: string; short: string };
+  /** Number of items inside and what it means for screen readers ("9 missing"); hidden when 0. */
+  count?: { value: number; label: string };
   content: ReactNode;
 };
 
@@ -37,7 +36,10 @@ function targetOfKey(key: string, current: number, count: number): number | null
   }
 }
 
-/** Only the selected tab is in the tab order; arrow keys, Home and End move between them. */
+/**
+ * Only the selected tab is in the tab order; arrow keys, Home and End move between them.
+ * On paper all panels are shown below each other (see global.css).
+ */
 export function Tabs<T extends string>({ label, tabs, value, onChange }: TabsProps<T>) {
   const id = useId();
   const listRef = useRef<HTMLDivElement>(null);
@@ -56,7 +58,7 @@ export function Tabs<T extends string>({ label, tabs, value, onChange }: TabsPro
   return (
     <>
       {/* The padding keeps the focus outline visible while the list can scroll sideways */}
-      <div className="-m-1 overflow-x-auto p-1 [scrollbar-width:none]">
+      <div className="-m-1 overflow-x-auto p-1 [scrollbar-width:none] print:hidden">
         <div
           ref={listRef}
           role="tablist"
@@ -84,17 +86,18 @@ export function Tabs<T extends string>({ label, tabs, value, onChange }: TabsPro
                   isSelected && [segmentedSelected, "text-ink"],
                 )}
               >
-                {tab.label}
-                {tab.count > 0 && (
+                <span className="sm:hidden">{tab.label.short}</span>
+                <span className="max-sm:hidden">{tab.label.long}</span>
+                {tab.count && tab.count.value > 0 && (
                   <>
                     <Badge
                       aria-hidden="true"
                       tone="primary"
                       className="px-1.5 py-0.5 text-[11px] leading-none font-bold tabular-nums"
                     >
-                      {tab.count}
+                      {tab.count.value}
                     </Badge>
-                    <span className="sr-only">{tab.countLabel}</span>
+                    <span className="sr-only">{tab.count.label}</span>
                   </>
                 )}
               </button>
@@ -110,7 +113,7 @@ export function Tabs<T extends string>({ label, tabs, value, onChange }: TabsPro
           aria-labelledby={`${id}-tab-${tab.value}`}
           tabIndex={0}
           hidden={tab.value !== value}
-          className="mt-5 rounded-card"
+          className="mt-5 rounded-card print:mt-8"
         >
           {tab.content}
         </div>

@@ -5,6 +5,7 @@ import { Report } from "@/components/report/Report";
 import type { Locale, Messages } from "@/i18n";
 import { REPORT_MESSAGES } from "@/i18n/report";
 import { analyzeCv, type AnalysisResult } from "@/lib/analyzer";
+import { cn } from "@/lib/cn";
 import { prefersReducedMotion } from "@/lib/motion";
 import { CvReadError, readCvFile, readPastedCv } from "@/lib/read-cv";
 import { CvForm, type CvSubmission, type ScanErrorCode } from "./CvForm";
@@ -52,15 +53,17 @@ export function CvChecker({ formMessages, locale }: CvCheckerProps) {
 
   return (
     <>
-      <CvForm
-        messages={formMessages}
-        isScanning={state.status === "scanning"}
-        error={state.status === "error" ? state.code : null}
-        // The old result belongs to another CV
-        onCvChange={() => setState({ status: "idle" })}
-        onError={(code) => setState({ status: "error", code })}
-        onSubmit={handleSubmit}
-      />
+      <div className={cn(state.status === "done" && "print:hidden")}>
+        <CvForm
+          messages={formMessages}
+          isScanning={state.status === "scanning"}
+          error={state.status === "error" ? state.code : null}
+          // The old result belongs to another CV
+          onCvChange={() => setState({ status: "idle" })}
+          onError={(code) => setState({ status: "error", code })}
+          onSubmit={handleSubmit}
+        />
+      </div>
       {state.status === "done" && <Report result={state.result} messages={REPORT_MESSAGES[locale]} />}
     </>
   );

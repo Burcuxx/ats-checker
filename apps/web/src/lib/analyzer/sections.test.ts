@@ -34,5 +34,8 @@ describe("headingOf", () => {
 
 it("keeps the bullets under a job title in the experience section", () => {
   const { byHeading } = splitSections("EXPERIENCE\nProject Manager\n• Led 4 projects");
-  expect(byHeading.experience).toEqual(["Project Manager", "• Led 4 projects"]);
+  expect(byHeading.experience).toEqual([
+    { text: "Project Manager", index: 1 },
+    { text: "• Led 4 projects", index: 2 },
+  ]);
 });

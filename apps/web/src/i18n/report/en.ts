@@ -1,5 +1,5 @@
 import type { DegreeLevel, LanguageKey, SectionId } from "@/lib/analyzer";
-import { formatDecimal, formatFileSize, formatPercent, shortList } from "./format";
+import { formatDate, formatDecimal, formatFileSize, formatPercent, reportFileName, shortList } from "./format";
 import type { ReportMessages } from "./types";
 
 const SECTIONS: Record<SectionId, string> = {
@@ -63,6 +63,8 @@ export const en: ReportMessages = {
   titleWithJobAd: "Match report",
   subtitleWithJobAd: "How readable your CV is for hiring software, and how closely it fits this job.",
 
+  scannedOn: (date) => `Scanned on ${formatDate(date, "en")}`,
+
   scoreLabel: "ATS score",
   levels: { ok: "ATS friendly", warn: "Needs work", bad: "At risk" },
   levelsWithJobAd: { ok: "Great fit", warn: "Partial fit", bad: "Low fit" },
@@ -88,10 +90,13 @@ export const en: ReportMessages = {
 
   tabs: {
     label: "Report sections",
-    plan: "Action plan",
+    plan: { long: "Action plan", short: "Plan" },
     planCount: (count) => plural(count, "suggestion"),
-    jobMatch: "Job match",
+    jobMatch: { long: "Job match", short: "Job" },
     jobMatchCount: (count) => `${count} missing`,
+    bullets: { long: "Bullets", short: "Bullets" },
+    bulletsCount: (count) => `${count} to strengthen`,
+    atsView: { long: "ATS view", short: "ATS" },
   },
 
   actionPlan: {
@@ -101,6 +106,7 @@ export const en: ReportMessages = {
     priorities: { critical: "Critical", worthFixing: "Worth fixing", suggested: "Suggested" },
     passedChecks: (count) => `Passed checks (${count})`,
     showAllSkills: "See all skills",
+    showBullets: "See the bullets",
   },
 
   checks: {
@@ -271,6 +277,7 @@ export const en: ReportMessages = {
   },
 
   jobMatch: {
+    title: "Job match",
     noJobAd: "Paste a job ad above to compare skills and requirements.",
     percent: (value) => formatPercent(value, "en"),
     keywordsTitle: "Keyword match",
@@ -329,5 +336,50 @@ export const en: ReportMessages = {
         detail: `Knowing ${LANGUAGES[adLanguage]} may be an advantage; add it to your CV if you speak it.`,
       }),
     },
+  },
+
+  bullets: {
+    title: "Your experience bullets",
+    summary: (total, weak) => `${plural(total, "bullet")} reviewed${weak ? `, ${weak} could be stronger` : ""}.`,
+    noBullets:
+      'No bullets found under an "Experience" heading. Check that the section has a standard heading, and write what you did as bullet points (•, -).',
+    allGood: "The reviewed bullets look good: they have numbers, say what you did and are the right length.",
+    tipsTitle: "How to strengthen them",
+    listTitle: "Bullets to strengthen",
+    issues: {
+      noNumber: { name: "No number", tip: "Quantify the result: add a percentage, amount, headcount or time saved." },
+      weak: {
+        name: "Weak phrasing",
+        tip: 'Replace "responsible for / helped with" with what you did and what came of it.',
+      },
+      noVerb: {
+        name: "Unclear action",
+        tip: 'Start with the action verb: "Led…", not "Successfully led…". If your CV is in Turkish, end with it: "…geliştirdim".',
+      },
+      long: { name: "Too long", tip: "Focus on one achievement and cut it to 1–2 lines." },
+      short: { name: "Too short", tip: "Add what you did, how you did it and the outcome." },
+    },
+  },
+
+  atsView: {
+    title: "ATS view",
+    subtitle:
+      "The plain text read from your file, with what we found marked. If something looks jumbled here, an ATS may see it jumbled too.",
+    noText:
+      "No text could be read. Your CV may be a scanned image; export it from Word or Google Docs as a text-based PDF.",
+    textLabel: "Text read from your CV",
+    legend: {
+      heading: "Section heading",
+      weakBullet: "Bullet to strengthen",
+      keyword: "Keyword from the ad",
+      contact: "Contact detail",
+    },
+  },
+
+  save: {
+    title: "Keep your report",
+    hint: "The report is gone once you close this page. In the print window, choose to save it as a PDF, then compare it with a new report after improving your CV.",
+    button: "Save as PDF",
+    fileName: (date, cvName) => reportFileName("ATS report", formatDate(date, "en"), cvName),
   },
 };
