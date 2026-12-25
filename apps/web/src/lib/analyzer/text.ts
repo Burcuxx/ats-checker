@@ -13,13 +13,21 @@ export const foldAll = (texts: readonly string[]) => texts.map(fold);
 
 export const escapeRegExp = (text: string) => text.replace(/[.*+?^${}()|[\]\\/]/g, "\\$&");
 
+/** Matches the terms (already folded) as whole words in text that was not folded; longer terms win. */
+export function wholeWordPattern(foldedTerms: string[]): RegExp {
+  const spellings = [...foldedTerms]
+    .sort((a, b) => b.length - a.length)
+    .map((term) => escapeRegExp(term).replace(/i/g, "[iıİI]").replace(/'/g, "['‘’]"));
+  return new RegExp(`(?<![\\p{L}\\p{N}])(?:${spellings.join("|")})(?![\\p{L}\\p{N}])`, "giu");
+}
+
 /** Whole-word search: "java" ≠ "javascript", "ui" ≠ "build". Both arguments must already be folded. */
 export const hasTerm = (haystack: string, term: string) =>
   new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRegExp(term)}($|[^\\p{L}\\p{N}])`, "u").test(haystack);
 
-/** Like hasTerm, but the word may continue: "figma" also finds "figmada". */
-export const hasWordStartingWith = (haystack: string, prefix: string) =>
-  new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRegExp(prefix)}`, "u").test(haystack);
+/** Like hasTerm, but the word may continue: "figma" also finds "figmada". Returns the words it finds. */
+export const wordsStartingWith = (haystack: string, prefix: string): string[] =>
+  haystack.match(new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(prefix)}[\\p{L}\\p{N}]*`, "gu")) ?? [];
 
 export const splitWords = (text: string) => text.split(/\s+/).filter(Boolean);
 

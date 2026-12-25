@@ -27,7 +27,33 @@
       transition-duration: 0.01ms !important;
     }
   }
+
+  /* On paper: light colors, every tab and accordion open, and no list item split between two pages. */
+  @media print {
+    :root, :root[data-theme] {
+      color-scheme: light;
+      print-color-adjust: exact; /* Without this, browsers leave out bars, badges and marks */
+    }
+
+    body { min-height: 0; background: none; }
+
+    /* A panel that first appears on paper would otherwise print its bars at the start of their animation */
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      box-shadow: none !important;
+    }
+
+    [role="tabpanel"][hidden] { display: block !important; }
+    details::details-content { content-visibility: visible; }
+
+    :focus-visible { outline: none; }
+    h2, h3, h4, h2 + p { break-after: avoid; }
+    li { break-inside: avoid; }
+  }
 }
+
+@page { margin: 14mm; }
 
 /* Grows the clickable area to 44px without changing how the element looks. */
 @utility touch-target {

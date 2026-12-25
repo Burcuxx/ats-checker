@@ -25,7 +25,7 @@ function yearsRequirement(foldedAd: string, sections: CvSections, now: Date): Re
   const { experience, education = [] } = sections.byHeading;
   // Without an experience section, look at everything except education dates
   const lines = experience?.length ? experience : sections.all.filter((line) => !education.includes(line));
-  const found = experienceYears(lines, now);
+  const found = experienceYears(lines.map(({ text }) => text), now);
   if (found === null) return [{ id: "years", status: "unknown", needed, found }];
   return [{ id: "years", status: found + YEARS_TOLERANCE >= needed ? "ok" : "miss", needed, found }];
 }

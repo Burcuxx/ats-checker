@@ -11,8 +11,17 @@ type ActionPlanProps = {
   fixes: Fix[];
   checks: Check[];
   messages: ReportMessages;
-  onShowJobMatch: () => void;
+  onShowTab: (tab: LinkedTab) => void;
 };
+
+/** The tabs that a plan item can lead to. */
+type LinkedTab = "jobMatch" | "bullets";
+
+function linkedTabOf(fix: Fix): LinkedTab | null {
+  if (fix.type === "keywords") return "jobMatch";
+  if (fix.type === "check" && (fix.check.id === "bulletNumbers" || fix.check.id === "bulletVerbs")) return "bullets";
+  return null;
+}
 
 type Priority = keyof ReportMessages["actionPlan"]["priorities"];
 
@@ -33,11 +42,12 @@ const numberStyles: Record<Priority, string> = {
   suggested: "bg-primary-soft text-primary",
 };
 
-export function ActionPlan({ fixes, checks, messages, onShowJobMatch }: ActionPlanProps) {
-  const { title, subtitle, nothingToFix, priorities, passedChecks, showAllSkills } = messages.actionPlan;
+export function ActionPlan({ fixes, checks, messages, onShowTab }: ActionPlanProps) {
+  const { title, subtitle, nothingToFix, priorities, passedChecks, showAllSkills, showBullets } = messages.actionPlan;
+  const linkTexts: Record<LinkedTab, string> = { jobMatch: showAllSkills, bullets: showBullets };
   const items = fixes.map((fix, index) => ({
     number: index + 1,
-    type: fix.type,
+    linkedTab: linkedTabOf(fix),
     priority: priorityOf(fix),
     text: describeFix(messages, fix),
   }));
@@ -60,7 +70,7 @@ export function ActionPlan({ fixes, checks, messages, onShowJobMatch }: ActionPl
               </Badge>
             </h3>
             <ol role="list" start={items[0].number} className="grid gap-5">
-              {items.map(({ number, type, text }) => (
+              {items.map(({ number, linkedTab, text }) => (
                 <li key={number} className="grid grid-cols-[34px_1fr] gap-3.5">
                   <span
                     aria-hidden="true"
@@ -74,13 +84,13 @@ export function ActionPlan({ fixes, checks, messages, onShowJobMatch }: ActionPl
                   <div className="min-w-0 wrap-anywhere">
                     <h4 className="text-[15px] font-bold">{text.title}</h4>
                     <p className="mt-0.5 text-sm text-muted">{text.detail}</p>
-                    {type === "keywords" && (
+                    {linkedTab && (
                       <button
                         type="button"
-                        onClick={onShowJobMatch}
-                        className="touch-target mt-1.5 cursor-pointer text-sm font-semibold text-primary hover:underline"
+                        onClick={() => onShowTab(linkedTab)}
+                        className="touch-target mt-1.5 cursor-pointer text-sm font-semibold text-primary hover:underline print:hidden"
                       >
-                        {showAllSkills} <span aria-hidden="true">→</span>
+                        {linkTexts[linkedTab]} <span aria-hidden="true">→</span>
                       </button>
                     )}
                   </div>

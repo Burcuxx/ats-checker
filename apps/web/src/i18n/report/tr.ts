@@ -1,5 +1,5 @@
 import type { DegreeLevel, LanguageKey, SectionId } from "@/lib/analyzer";
-import { formatDecimal, formatFileSize, formatPercent, shortList } from "./format";
+import { formatDate, formatDecimal, formatFileSize, formatPercent, reportFileName, shortList } from "./format";
 import type { ReportMessages } from "./types";
 
 const SECTIONS: Record<SectionId, string> = {
@@ -66,6 +66,8 @@ export const tr: ReportMessages = {
   titleWithJobAd: "Eşleşme raporu",
   subtitleWithJobAd: "CV'nizin işe alım yazılımı için ne kadar okunur olduğu ve bu ilana ne kadar uyduğu.",
 
+  scannedOn: (date) => `${formatDate(date, "tr")} tarihinde tarandı`,
+
   scoreLabel: "ATS puanı",
   levels: { ok: "ATS uyumlu", warn: "Geliştirilebilir", bad: "Riskli" },
   levelsWithJobAd: { ok: "Çok uygun", warn: "Kısmen uygun", bad: "Düşük uyum" },
@@ -91,10 +93,13 @@ export const tr: ReportMessages = {
 
   tabs: {
     label: "Rapor bölümleri",
-    plan: "Eylem planı",
+    plan: { long: "Eylem planı", short: "Plan" },
     planCount: (count) => `${count} öneri`,
-    jobMatch: "İlan eşleşmesi",
+    jobMatch: { long: "İlan eşleşmesi", short: "İlan" },
     jobMatchCount: (count) => `${count} eksik`,
+    bullets: { long: "Maddeler", short: "Maddeler" },
+    bulletsCount: (count) => `${count} güçlendirilecek madde`,
+    atsView: { long: "ATS görünümü", short: "ATS" },
   },
 
   actionPlan: {
@@ -104,6 +109,7 @@ export const tr: ReportMessages = {
     priorities: { critical: "Kritik", worthFixing: "Düzeltmeye değer", suggested: "Önerilen" },
     passedChecks: (count) => `Geçen kontroller (${count})`,
     showAllSkills: "Tüm becerileri gör",
+    showBullets: "Maddeleri gör",
   },
 
   checks: {
@@ -278,6 +284,7 @@ export const tr: ReportMessages = {
   },
 
   jobMatch: {
+    title: "İlan eşleşmesi",
     noJobAd: "Beceri ve gereksinim karşılaştırması için yukarıya bir iş ilanı yapıştırın.",
     percent: (value) => formatPercent(value, "tr"),
     keywordsTitle: "Anahtar kelime eşleşmesi",
@@ -334,5 +341,51 @@ export const tr: ReportMessages = {
         detail: `${LANGUAGES[adLanguage]} bilmek avantaj olabilir; biliyorsanız CV'nize ekleyin.`,
       }),
     },
+  },
+
+  bullets: {
+    title: "Deneyim maddeleriniz",
+    summary: (total, weak) =>
+      weak ? `${total} madde incelendi, ${weak} tanesi güçlendirilebilir.` : `${total} madde incelendi.`,
+    noBullets:
+      '"Deneyim" başlığı altında madde bulunamadı. Bölümün standart bir başlığı olduğunu kontrol edin ve yaptıklarınızı madde işaretleriyle (•, -) yazın.',
+    allGood: "İncelenen maddeler iyi görünüyor: sayı içeriyor, ne yaptığınızı söylüyor ve uygun uzunlukta.",
+    tipsTitle: "Nasıl güçlendirilir",
+    listTitle: "Güçlendirilecek maddeler",
+    issues: {
+      noNumber: { name: "Sayı yok", tip: "Sonucu ölçün: yüzde, tutar, kişi sayısı veya süre ekleyin." },
+      weak: {
+        name: "Zayıf ifade",
+        tip: '"Sorumluydum, yardımcı oldum" yerine ne yaptığınızı ve sonucunu yazın.',
+      },
+      noVerb: {
+        name: "Eylem net değil",
+        tip: 'Maddeyi "geliştirdim, yönettim" gibi bir eylemle bitirin. CV\'niz İngilizceyse eylemle başlayın: "Led, Built".',
+      },
+      long: { name: "Çok uzun", tip: "Tek bir başarıya odaklanıp 1–2 satıra indirin." },
+      short: { name: "Çok kısa", tip: "Ne yaptığınızı, nasıl yaptığınızı ve sonucunu ekleyin." },
+    },
+  },
+
+  atsView: {
+    title: "ATS görünümü",
+    subtitle:
+      "Dosyanızdan okunan düz metin, bulduklarımız işaretlenmiş hâlde. Burada karışık görünen bir yer, ATS'de de karışık görünebilir.",
+    noText:
+      "Metin okunamadı. CV'niz taranmış bir görsel olabilir; Word veya Google Docs'tan metin içeren bir PDF olarak dışa aktarın.",
+    textLabel: "CV'nizden okunan metin",
+    legend: {
+      heading: "Bölüm başlığı",
+      weakBullet: "Güçlendirilecek madde",
+      keyword: "İlandaki kelime",
+      contact: "İletişim bilgisi",
+    },
+  },
+
+  save: {
+    title: "Raporunuzu saklayın",
+    hint: "Sayfayı kapatınca rapor kaybolur. Açılan yazdırma penceresinde PDF olarak kaydetmeyi seçin; CV'nizi düzeltince yeni raporla karşılaştırabilirsiniz.",
+    button: "PDF olarak kaydet",
+    fileName: (date, cvName) => reportFileName("ATS raporu", formatDate(date, "tr"), cvName),
   },
 };

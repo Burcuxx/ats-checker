@@ -67,6 +67,12 @@ describe.each(LOCALES)("report messages: %s", (locale) => {
   });
 });
 
+it("counts bullets in the singular and leaves out a zero", () => {
+  const { summary } = REPORT_MESSAGES.en.bullets;
+  expect(summary(1, 1)).toBe("1 bullet reviewed, 1 could be stronger.");
+  expect(summary(4, 0)).toBe("4 bullets reviewed.");
+});
+
 it("does not mention a file when the text was pasted", () => {
   const titleOf = (document: CvDocument) => describeCheck(REPORT_MESSAGES.en, analyzeCv(document).checks[0]).title;
   expect(titleOf({ text: "Too short", file: null })).toBe("Text is too short");
@@ -87,6 +93,18 @@ it("writes numbers the way each language does", () => {
 it("writes percentages the way each language does", () => {
   expect(formatPercent(64, "en")).toBe("64%");
   expect(formatPercent(64, "tr")).toBe("%64");
+});
+
+it("writes the scan date the way each language does", () => {
+  const date = new Date(2026, 11, 23);
+  expect(REPORT_MESSAGES.en.scannedOn(date)).toBe("Scanned on December 23, 2026");
+  expect(REPORT_MESSAGES.tr.scannedOn(date)).toBe("23 Aralık 2026 tarihinde tarandı");
+});
+
+it("names the saved report after the CV and the date", () => {
+  const date = new Date(2026, 11, 23);
+  expect(REPORT_MESSAGES.en.save.fileName(date, "Ada.Lovelace_CV.pdf")).toBe("Ada.Lovelace_CV - ATS report December 23, 2026");
+  expect(REPORT_MESSAGES.tr.save.fileName(date)).toBe("ATS raporu 23 Aralık 2026");
 });
 
 it("shortens a long list of missing skills", () => {

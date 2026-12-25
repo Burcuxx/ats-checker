@@ -7,6 +7,7 @@ import { Notice } from "@/components/ui/Notice";
 import { describeRequirement, type ReportMessages } from "@/i18n/report";
 import type { AnalysisResult, KeywordMatch, Requirement } from "@/lib/analyzer";
 import { KeywordList } from "./KeywordList";
+import { PrintTitle } from "./PrintTitle";
 
 type Messages = ReportMessages["jobMatch"];
 
@@ -77,7 +78,7 @@ function Requirements({ requirements, messages }: { requirements: Requirement[];
 
 function MatchCard({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <Card>
+    <Card className="break-inside-avoid">
       <h3 className="mb-2 text-lg font-bold tracking-tight">{title}</h3>
       {children}
     </Card>
@@ -88,26 +89,29 @@ type JobMatchProps = Pick<AnalysisResult, "keywords" | "requirements"> & { messa
 
 /** Compares the CV with the job ad. Requirements come first: missing one matters more than missing a skill. */
 export function JobMatch({ keywords, requirements, messages }: JobMatchProps) {
-  if (!keywords || !requirements) return <Notice>{messages.noJobAd}</Notice>;
+  if (!keywords || !requirements) return <Notice className="print:hidden">{messages.noJobAd}</Notice>;
   const isOtherLanguage = requirements.some(({ id }) => id === "adLanguage");
 
   return (
-    <div className="grid items-start gap-4 min-[760px]:grid-cols-2">
-      <MatchCard title={messages.requirementsTitle}>
-        {requirements.length ? (
-          <Requirements requirements={requirements} messages={messages} />
-        ) : (
-          <Notice>{messages.noRequirements}</Notice>
-        )}
-      </MatchCard>
-      <MatchCard title={messages.keywordsTitle}>
-        {isOtherLanguage && (
-          <Notice tone="warn" className="mb-3 px-3 py-2.5 text-[13px]">
-            {messages.otherLanguage}
-          </Notice>
-        )}
-        <Keywords keywords={keywords} messages={messages} />
-      </MatchCard>
-    </div>
+    <section>
+      <PrintTitle>{messages.title}</PrintTitle>
+      <div className="grid items-start gap-4 min-[760px]:grid-cols-2">
+        <MatchCard title={messages.requirementsTitle}>
+          {requirements.length ? (
+            <Requirements requirements={requirements} messages={messages} />
+          ) : (
+            <Notice>{messages.noRequirements}</Notice>
+          )}
+        </MatchCard>
+        <MatchCard title={messages.keywordsTitle}>
+          {isOtherLanguage && (
+            <Notice tone="warn" className="mb-3 px-3 py-2.5 text-[13px]">
+              {messages.otherLanguage}
+            </Notice>
+          )}
+          <Keywords keywords={keywords} messages={messages} />
+        </MatchCard>
+      </div>
+    </section>
   );
 }

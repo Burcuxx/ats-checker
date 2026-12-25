@@ -75,30 +75,33 @@ export function headingOf(line: string): HeadingId | null {
   return looksLikeHeading && !isJobTitle(text) ? sectionOf(text) : null;
 }
 
+/** A line of the CV without surrounding spaces; `index` is its position in the original text. */
+export type CvLine = { text: string; index: number };
+
 export type CvSections = {
   /** Lines before the first heading. */
-  top: string[];
+  top: CvLine[];
   /** Every line except headings. */
-  all: string[];
+  all: CvLine[];
   /** Only the sections whose heading appears in the CV. */
-  byHeading: Partial<Record<HeadingId, string[]>>;
+  byHeading: Partial<Record<HeadingId, CvLine[]>>;
 };
 
 export function splitSections(text: string): CvSections {
   const sections: CvSections = { top: [], all: [], byHeading: {} };
   let current = sections.top;
 
-  for (const rawLine of text.split("\n")) {
-    const line = rawLine.trim();
-    if (!line) continue;
+  text.split("\n").forEach((rawLine, index) => {
+    const line = { text: rawLine.trim(), index };
+    if (!line.text) return;
 
-    const heading = headingOf(line);
+    const heading = headingOf(line.text);
     if (heading) {
       current = sections.byHeading[heading] ??= [];
-      continue;
+      return;
     }
     current.push(line);
     sections.all.push(line);
-  }
+  });
   return sections;
 }

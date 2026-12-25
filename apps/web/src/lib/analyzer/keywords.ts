@@ -9,8 +9,8 @@ import {
   escapeRegExp,
   fold,
   hasTerm,
-  hasWordStartingWith,
   lowerTr,
+  wordsStartingWith,
   type TextLanguage,
 } from "./text";
 import type { KeywordMatch } from "./types";
@@ -19,7 +19,8 @@ type Term = {
   name: string;
   spellings: string[];
   score: number;
-  isInCv: (foldedCv: string) => boolean;
+  /** The forms of the term that the CV uses, folded; empty when it is missing. */
+  formsInCv: (foldedCv: string) => string[];
 };
 
 const MIN_KNOWN_SKILLS = 3;
@@ -38,20 +39,24 @@ const FREQUENT_WORD_LANGUAGES: (LanguageKey | null)[] = ["turkish", "english", n
 const LANGUAGE_WORDS = new Set(Object.values(LANGUAGE_NAMES).flat());
 
 /** Accepts plurals ("design tokens", "a design token") and Turkish suffixes on long names ("salesforceu"). */
-function hasSkill(foldedCv: string, { spellings, cvForms }: Required<Skill>): boolean {
-  return [...spellings, ...cvForms].some((spelling) => {
-    if (hasTerm(foldedCv, spelling)) return true;
-    if (spelling.length < MIN_PREFIX_LENGTH) return false; // "excel" is not "excels"
-    if (spelling.endsWith("s") && hasTerm(foldedCv, spelling.slice(0, -1))) return true;
-    return spelling.includes(" ") ? hasTerm(foldedCv, `${spelling}s`) : hasWordStartingWith(foldedCv, spelling);
+function skillForms(foldedCv: string, { spellings, cvForms }: Required<Skill>): string[] {
+  return [...spellings, ...cvForms].flatMap((spelling) => {
+    const forms = [spelling];
+    // "excel" is not "excels"
+    if (spelling.length >= MIN_PREFIX_LENGTH) {
+      if (spelling.endsWith("s")) forms.push(spelling.slice(0, -1));
+      if (spelling.includes(" ")) forms.push(`${spelling}s`);
+      else forms.push(...wordsStartingWith(foldedCv, spelling));
+    }
+    return forms.filter((form) => hasTerm(foldedCv, form));
   });
 }
 
 /** Compares stems, so "deliveries" finds "delivery" and "planlama" finds "planladım". */
-function hasWordForm(foldedCv: string, foldedWord: string, language: TextLanguage): boolean {
-  if (hasTerm(foldedCv, foldedWord)) return true;
+function wordForms(foldedCv: string, foldedWord: string, language: TextLanguage): string[] {
   const wanted = stem(foldedWord, language);
-  return foldedCv.split(/[^\p{L}\p{N}]+/u).some((word) => word !== "" && stem(word, language) === wanted);
+  const sameStem = foldedCv.split(/[^\p{L}\p{N}]+/u).filter((word) => word !== "" && stem(word, language) === wanted);
+  return hasTerm(foldedCv, foldedWord) ? [foldedWord, ...sameStem] : sameStem;
 }
 
 function knownSkills(foldedAd: string): Term[] {
@@ -67,7 +72,7 @@ function knownSkills(foldedAd: string): Term[] {
       name,
       spellings,
       score: KNOWN_SKILL_SCORE + mentions,
-      isInCv: (foldedCv) => hasSkill(foldedCv, skill),
+      formsInCv: (foldedCv) => skillForms(foldedCv, skill),
     });
   }
   return terms;
@@ -111,7 +116,7 @@ function addFrequentWords(terms: Term[], jobAd: string): Term[] {
       name: word,
       spellings: [folded],
       score: count,
-      isInCv: (foldedCv) => hasWordForm(foldedCv, folded, language),
+      formsInCv: (foldedCv) => wordForms(foldedCv, folded, language),
     });
   }
   return result;
@@ -139,7 +144,8 @@ function findOtherTerms(jobAd: string, terms: Term[]): string[] {
   return [...names].slice(0, MAX_OTHER_TERMS);
 }
 
-export function matchKeywords(jobAd: string, cvText: string): KeywordMatch {
+/** `cvForms` are the words of the CV that count as found keywords, folded. */
+export function matchKeywords(jobAd: string, cvText: string): KeywordMatch & { cvForms: string[] } {
   const foldedCv = fold(cvText);
   const known = knownSkills(fold(jobAd));
 
@@ -151,9 +157,18 @@ export function matchKeywords(jobAd: string, cvText: string): KeywordMatch {
   const otherTerms = main === "german" ? [] : findOtherTerms(jobAd, terms);
   const other = otherTerms.map((name) => ({ name, inCv: hasTerm(foldedCv, fold(name)) }));
 
-  const picked = [...terms].sort((a, b) => b.score - a.score).slice(0, MAX_KEYWORDS);
-  const found = picked.filter((term) => term.isInCv(foldedCv)).map((term) => term.name);
-  const missing = picked.filter((term) => !term.isInCv(foldedCv)).map((term) => term.name);
+  const picked = [...terms]
+    .sort((a, b) => b.score - a.score)
+    .slice(0, MAX_KEYWORDS)
+    .map(({ name, formsInCv }) => ({ name, forms: formsInCv(foldedCv) }));
+  const found = picked.filter(({ forms }) => forms.length > 0).map(({ name }) => name);
+  const missing = picked.filter(({ forms }) => !forms.length).map(({ name }) => name);
 
-  return { found, missing, other, percent: picked.length ? Math.round((found.length / picked.length) * 100) : null };
+  return {
+    found,
+    missing,
+    other,
+    percent: picked.length ? Math.round((found.length / picked.length) * 100) : null,
+    cvForms: [...new Set(picked.flatMap(({ forms }) => forms))],
+  };
 }

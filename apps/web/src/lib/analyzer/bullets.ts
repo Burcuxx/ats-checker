@@ -1,5 +1,5 @@
 import { ACTION_PHRASES_FOLDED, ENGLISH_VERB_FORMS, WEAK_PHRASES_FOLDED } from "./data/verbs";
-import type { CvSections } from "./sections";
+import type { CvLine, CvSections } from "./sections";
 import { fold, splitWords, type TextLanguage } from "./text";
 import type { BulletIssue } from "./types";
 
@@ -9,19 +9,24 @@ const SENTENCE_END = /[.!?;:]$/;
 const CONTACT_INFO = /linkedin\.com|https?:|www\.|@|\.(com|net|org|de|io|tr)\b/;
 const LINKS = /\s*(https?:\/\/\S+|www\.\S+|\S*linkedin\.com\/\S*)/gi;
 
+/** A bullet and the lines of the CV it was read from. */
+type FoundBullet = { text: string; lineIndexes: number[] };
+
 const wordCountOf = (text: string) => text.split(/\s+/).length;
 
 /** Bullets with a mark (•, -). Rejoins bullets that a PDF wrapped onto the next line. */
-function markedBullets(lines: string[]): string[] {
-  const bullets: string[] = [];
+function markedBullets(lines: CvLine[]): FoundBullet[] {
+  const bullets: FoundBullet[] = [];
   let isOpen = false; // did the previous bullet stop mid-sentence?
 
-  for (const line of lines) {
+  for (const { text: line, index } of lines) {
+    const previous = bullets.at(-1);
     if (BULLET_MARK.test(line)) {
-      bullets.push(line.replace(BULLET_MARK, "").trim());
+      bullets.push({ text: line.replace(BULLET_MARK, "").trim(), lineIndexes: [index] });
       isOpen = !SENTENCE_END.test(line);
-    } else if (bullets.length && isOpen && /^[a-zçğıöşü(]/.test(line) && !CONTACT_INFO.test(line)) {
-      bullets[bullets.length - 1] += ` ${line}`;
+    } else if (previous && isOpen && /^[a-zçğıöşü(]/.test(line) && !CONTACT_INFO.test(line)) {
+      previous.text += ` ${line}`;
+      previous.lineIndexes.push(index);
       isOpen = !SENTENCE_END.test(line);
     } else {
       isOpen = false;
@@ -31,31 +36,32 @@ function markedBullets(lines: string[]): string[] {
 }
 
 /** Without marks, long sentences in the experience section count as bullets. */
-function unmarkedBullets(lines: string[]): string[] {
-  const sentences: string[] = [];
-  for (const line of lines) {
+function unmarkedBullets(lines: CvLine[]): FoundBullet[] {
+  const sentences: FoundBullet[] = [];
+  for (const { text: line, index } of lines) {
     const previous = sentences.at(-1);
-    if (previous && !SENTENCE_END.test(previous) && /^[a-zçğıöşü(&]/.test(line)) {
-      sentences[sentences.length - 1] = `${previous} ${line}`;
+    if (previous && !SENTENCE_END.test(previous.text) && /^[a-zçğıöşü(&]/.test(line)) {
+      previous.text += ` ${line}`;
+      previous.lineIndexes.push(index);
     } else {
-      sentences.push(line);
+      sentences.push({ text: line, lineIndexes: [index] });
     }
   }
   // Lines with a date range are job titles, not bullets
   return sentences.filter(
-    (line) =>
-      wordCountOf(line) >= 8 && !/(19|20)\d{2}\s*[–—-]/.test(line) && !/\|\s*\w+\s+(19|20)\d{2}/.test(line),
+    ({ text }) =>
+      wordCountOf(text) >= 8 && !/(19|20)\d{2}\s*[–—-]/.test(text) && !/\|\s*\w+\s+(19|20)\d{2}/.test(text),
   );
 }
 
 /** Experience only: project and certificate lists are not judged as achievements. */
-export function extractBullets({ top, byHeading }: CvSections): string[] {
+export function extractBullets({ top, byHeading }: CvSections): FoundBullet[] {
   const marked = markedBullets(byHeading.experience ?? top);
   if (!marked.length) return unmarkedBullets(byHeading.experience ?? []).slice(0, MAX_BULLETS);
 
   return marked
-    .map((bullet) => bullet.replace(LINKS, "").trim())
-    .filter((bullet) => wordCountOf(bullet) >= 3)
+    .map((bullet) => ({ ...bullet, text: bullet.text.replace(LINKS, "").trim() }))
+    .filter(({ text }) => wordCountOf(text) >= 3)
     .slice(0, MAX_BULLETS);
 }
 
