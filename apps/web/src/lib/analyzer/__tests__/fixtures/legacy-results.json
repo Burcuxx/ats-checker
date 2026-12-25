@@ -1,0 +1,9042 @@
+{
+ "Sample_SEO_CV.pdf": {
+  "doc": {
+   "text": "Name Surname\nIstanbul | name@example.com | +90 555 000 00 00 | linkedin.com/in/someone\nSUMMARY\nSEO content specialist with experience across iGaming, media and technology comp\nanies, writing and optimising content for international markets, working closely\nwith technical SEO, product and design teams to grow organic visibility and imp\nrove search rankings for competitive keywords in multiple territories.\nEXPERIENCE\nSEO Content Specialist - Example Co\n03/2021 - Present\n- Set editorial priorities for iGaming content using keyword research, search in\ntent, competitor analysis and content gaps\n- Write and optimise iGaming content briefs, articles and landing pages around a\nudience needs\n- Work with technical SEO and development teams to address crawlability and inde\nxing issues\n- Turn keyword ranking and content performance data into SEO reports and recomme\nndations\n- Identify pages to refresh by monitoring search performance in Semrush and Ahre\nfs\n- Wrote and edited iGaming articles, blog posts and product descriptions around\ntarget keywords\n- Built content briefs using keyword and competitor research in Semrush and Ahre\nfs\nContent Writer - Sample Ltd\n06/2017 - 02/2021\n- Optimised title tags, meta descriptions, headings and internal links on existi\nng pages\n- Tracked organic search performance and recommended updates to existing content\n- Edited website copy and metadata, placing relevant keywords in titles and desc\nriptions\n- Coordinated video assets, metadata and release schedules for OTT and VOD conte\nnt\n- Checked SEO, grammar, spelling, punctuation and style before publishing conten\nt\n- Diagnosed alarm system issues and guided English-speaking customers through tr\noubleshooting\n- Grew organic traffic by 35% in 9 months\nEDUCATION\nBachelor's Degree, Marmara University, 2013 - 2017\nSKILLS\nSEO, Semrush, Ahrefs, Google Search Console, Screaming Frog, WordPress\nLANGUAGES\nTurkish (native), English (proficient)\n\n",
+   "pages": 1,
+   "images": 0,
+   "columns": false,
+   "multiColRatio": 0
+  },
+  "results": {
+   "none": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "info",
+      "id": "jd",
+      "status": "warn",
+      "weight": 0,
+      "p": {}
+     }
+    ],
+    "score": 88,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44
+    },
+    "wc": 288,
+    "kw": null,
+    "reqs": null,
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   },
+   "englishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 62,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 288,
+    "kw": {
+     "found": [],
+     "missing": [
+      "design system",
+      "typescript",
+      "storybook",
+      "storyblok",
+      "rest api",
+      "next.js",
+      "graphql",
+      "react",
+      "ci/cd",
+      "sap"
+     ],
+     "other": [
+      {
+       "name": "Computer",
+       "inCv": false
+      },
+      {
+       "name": "Science",
+       "inCv": false
+      },
+      {
+       "name": "Commerce",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 5,
+       "have": 9.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   },
+   "turkishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 62,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 288,
+    "kw": {
+     "found": [],
+     "missing": [
+      "javascript",
+      "postgresql",
+      "node.js",
+      "docker"
+     ],
+     "other": [
+      {
+       "name": "Geliştirici",
+       "inCv": false
+      },
+      {
+       "name": "Bilgisayar",
+       "inCv": false
+      },
+      {
+       "name": "Mühendisliği",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 3,
+       "have": 9.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "english"
+      },
+      "status": "ok"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   },
+   "german": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 62,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 288,
+    "kw": {
+     "found": [],
+     "missing": [
+      "typescript",
+      "react",
+      "und",
+      "für",
+      "wir",
+      "mit",
+      "die",
+      "ein"
+     ],
+     "other": [
+      {
+       "name": "Entwickler",
+       "inCv": false
+      },
+      {
+       "name": "Berlin",
+       "inCv": false
+      },
+      {
+       "name": "Entwicklung",
+       "inCv": false
+      },
+      {
+       "name": "Anwendung",
+       "inCv": false
+      },
+      {
+       "name": "Arbeitsumgebung",
+       "inCv": false
+      },
+      {
+       "name": "Werkzeugen",
+       "inCv": false
+      },
+      {
+       "name": "Kenntnisse",
+       "inCv": false
+      },
+      {
+       "name": "Stelle",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "adLang",
+      "p": {
+       "ad": "german",
+       "cv": "english"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   },
+   "englishWithDutch": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44,
+     "keywords": 20
+    },
+    "wc": 288,
+    "kw": {
+     "found": [
+      "seo"
+     ],
+     "missing": [
+      "google analytics",
+      "een",
+      "met",
+      "van"
+     ],
+     "other": [
+      {
+       "name": "Amsterdam",
+       "inCv": false
+      }
+     ],
+     "pct": 20
+    },
+    "reqs": [
+     {
+      "id": "adPart",
+      "p": {
+       "ad": "dutch"
+      },
+      "status": "unknown"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   },
+   "nonTechnical": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 62,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 288,
+    "kw": {
+     "found": [],
+     "missing": [
+      "supervisor",
+      "store",
+      "retail",
+      "cashiers",
+      "merchandising",
+      "inventory"
+     ],
+     "other": [
+      {
+       "name": "Marta",
+       "inCv": false
+      },
+      {
+       "name": "Nordstrand",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 2,
+       "have": 9.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 0.5
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   },
+   "polishLanguage": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 288
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "Sample_SEO_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.02"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "pass",
+      "weight": 6,
+      "p": {
+       "wc": 288,
+       "short": false
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 14,
+       "without": 13
+      },
+      "ratio": 0.07142857142857142
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 14,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 62,
+    "subs": {
+     "format": 100,
+     "structure": 100,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 288,
+    "kw": {
+     "found": [],
+     "missing": [
+      "hubspot"
+     ],
+     "other": [
+      {
+       "name": "Support",
+       "inCv": false
+      },
+      {
+       "name": "Agent",
+       "inCv": false
+      },
+      {
+       "name": "Polish",
+       "inCv": false
+      },
+      {
+       "name": "PhD",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "french"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "polish"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Set editorial priorities for iGaming content using keyword research, search in tent, competitor analysis and content gaps",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Write and optimise iGaming content briefs, articles and landing pages around a udience needs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Work with technical SEO and development teams to address crawlability and inde xing issues",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Turn keyword ranking and content performance data into SEO reports and recomme ndations",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Identify pages to refresh by monitoring search performance in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Wrote and edited iGaming articles, blog posts and product descriptions around target keywords",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Built content briefs using keyword and competitor research in Semrush and Ahre fs",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Optimised title tags, meta descriptions, headings and internal links on existi ng pages",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Tracked organic search performance and recommended updates to existing content",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Edited website copy and metadata, placing relevant keywords in titles and desc riptions",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Coordinated video assets, metadata and release schedules for OTT and VOD conte nt",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Checked SEO, grammar, spelling, punctuation and style before publishing conten t",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Diagnosed alarm system issues and guided English-speaking customers through tr oubleshooting",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Grew organic traffic by 35% in 9 months",
+      "issues": []
+     }
+    ]
+   }
+  }
+ },
+ "TwoColumn_Dev_CV.pdf": {
+  "doc": {
+   "text": "SUMMARY\nFrontend developer. Brings experience\nintegrating REST APIs, improving frontend\nperformance and building data-driven e-\ncommerce interfaces with ASP.NET Razor.\nSKILLS\nReact, Next.js, TypeScript, Tailwind,\nASP.NET Razor, REST APIs, Git, monorepo\ntooling, Vercel hosting.\nEDUCATION\nBachelor's Degree, Computer Engineering,\nExample University, 2016 – 2020\nCONTACT\ndev@example.com\n+90 555 111 22 33\nlinkedin.com/in/devname\n\nEXPERIENCE\nFrontend Developer — Agency X\n01/2021 – Present\n• Built responsive storefronts for 12 e-commerce brands, cutting average page load\ntime by 30%.\n• Applied mobile-first development standards and participated in Agile sprint\nplanning.\n• Integrated REST APIs for product, cart and checkout flows across multiple client\nprojects and marketplaces.\nJunior Developer — Studio Y\n06/2020 – 12/2020\n• Developed reusable UI components in React and TypeScript for a shared design\nsystem.\n• Maintained legacy ASP.NET Razor pages and fixed accessibility issues.\nPROJECTS\nmaximum.com.tr, newbalance.com.tr, monsternotebook.de, ukinox.com.tr,\nhyplit.com, konyalisaat.com.tr, faiksonmez.com and Artworks from Pera Museum\n(Chrome extension).\n\n",
+   "pages": 1,
+   "images": 0,
+   "columns": true,
+   "multiColRatio": 0.20833333333333334
+  },
+  "results": {
+   "none": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     },
+     {
+      "cat": "info",
+      "id": "jd",
+      "status": "warn",
+      "weight": 0,
+      "p": {}
+     }
+    ],
+    "score": 77,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44
+    },
+    "wc": 150,
+    "kw": null,
+    "reqs": null,
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   },
+   "englishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     }
+    ],
+    "score": 66,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44,
+     "keywords": 40
+    },
+    "wc": 150,
+    "kw": {
+     "found": [
+      "typescript",
+      "rest api",
+      "next.js",
+      "react"
+     ],
+     "missing": [
+      "design system",
+      "storybook",
+      "storyblok",
+      "graphql",
+      "ci/cd",
+      "sap"
+     ],
+     "other": [
+      {
+       "name": "Computer",
+       "inCv": true
+      },
+      {
+       "name": "Science",
+       "inCv": false
+      },
+      {
+       "name": "Commerce",
+       "inCv": true
+      }
+     ],
+     "pct": 40
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 5,
+       "have": 6.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   },
+   "turkishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     }
+    ],
+    "score": 54,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 150,
+    "kw": {
+     "found": [],
+     "missing": [
+      "javascript",
+      "postgresql",
+      "node.js",
+      "docker"
+     ],
+     "other": [
+      {
+       "name": "Geliştirici",
+       "inCv": false
+      },
+      {
+       "name": "Bilgisayar",
+       "inCv": false
+      },
+      {
+       "name": "Mühendisliği",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 3,
+       "have": 6.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "english"
+      },
+      "status": "ok"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   },
+   "german": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     }
+    ],
+    "score": 61,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44,
+     "keywords": 25
+    },
+    "wc": 150,
+    "kw": {
+     "found": [
+      "typescript",
+      "react"
+     ],
+     "missing": [
+      "und",
+      "für",
+      "wir",
+      "mit",
+      "die",
+      "ein"
+     ],
+     "other": [
+      {
+       "name": "Entwickler",
+       "inCv": false
+      },
+      {
+       "name": "Berlin",
+       "inCv": false
+      },
+      {
+       "name": "Entwicklung",
+       "inCv": false
+      },
+      {
+       "name": "Anwendung",
+       "inCv": false
+      },
+      {
+       "name": "Arbeitsumgebung",
+       "inCv": false
+      },
+      {
+       "name": "Werkzeugen",
+       "inCv": false
+      },
+      {
+       "name": "Kenntnisse",
+       "inCv": false
+      },
+      {
+       "name": "Stelle",
+       "inCv": false
+      }
+     ],
+     "pct": 25
+    },
+    "reqs": [
+     {
+      "id": "adLang",
+      "p": {
+       "ad": "german",
+       "cv": "english"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   },
+   "englishWithDutch": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     }
+    ],
+    "score": 54,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 150,
+    "kw": {
+     "found": [],
+     "missing": [
+      "google analytics",
+      "seo",
+      "een",
+      "met",
+      "van"
+     ],
+     "other": [
+      {
+       "name": "Amsterdam",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "adPart",
+      "p": {
+       "ad": "dutch"
+      },
+      "status": "unknown"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   },
+   "nonTechnical": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     }
+    ],
+    "score": 54,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 150,
+    "kw": {
+     "found": [],
+     "missing": [
+      "supervisor",
+      "store",
+      "retail",
+      "cashiers",
+      "merchandising",
+      "inventory"
+     ],
+     "other": [
+      {
+       "name": "Marta",
+       "inCv": false
+      },
+      {
+       "name": "Nordstrand",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 2,
+       "have": 6.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 0.5
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   },
+   "polishLanguage": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 150
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "fail",
+      "weight": 10,
+      "p": {
+       "two": true
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "TwoColumn_Dev_CV.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.06"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 150,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 4
+      },
+      "ratio": 0.2
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 1
+      },
+      "ratio": 0.8
+     }
+    ],
+    "score": 54,
+    "subs": {
+     "format": 82,
+     "structure": 92,
+     "content": 44,
+     "keywords": 0
+    },
+    "wc": 150,
+    "kw": {
+     "found": [],
+     "missing": [
+      "hubspot"
+     ],
+     "other": [
+      {
+       "name": "Support",
+       "inCv": false
+      },
+      {
+       "name": "Agent",
+       "inCv": false
+      },
+      {
+       "name": "Polish",
+       "inCv": false
+      },
+      {
+       "name": "PhD",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "french"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "polish"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Built responsive storefronts for 12 e-commerce brands, cutting average page load time by 30%.",
+      "issues": []
+     },
+     {
+      "text": "Applied mobile-first development standards and participated in Agile sprint planning.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Integrated REST APIs for product, cart and checkout flows across multiple client projects and marketplaces.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Developed reusable UI components in React and TypeScript for a shared design system.",
+      "issues": [
+       "noNumber"
+      ]
+     },
+     {
+      "text": "Maintained legacy ASP.NET Razor pages and fixed accessibility issues.",
+      "issues": [
+       "noNumber"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "ornek_cv.docx": {
+  "doc": {
+   "text": "Ayşe Yılmaz\n\nİstanbul | ayse.yilmaz@example.com | +90 555 123 45 67 | linkedin.com/in/ayseyilmaz\n\n\n\nÖZET\n\n5 yıllık deneyime sahip yazılım geliştirici. React, Node.js ve PostgreSQL ile ölçeklenebilir web uygulamaları geliştirdim.\n\n\n\nİŞ DENEYİMİ\n\nKıdemli Yazılım Geliştirici — Örnek Teknoloji A.Ş.\n\n03/2021 – Günümüz\n\n- Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.\n\n- 6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.\n\n- CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.\n\n\n\nYazılım Geliştirici — Deneme Yazılım Ltd.\n\n06/2019 – 02/2021\n\n- 200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.\n\n- REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.\n\n\n\nEĞİTİM\n\nBilgisayar Mühendisliği, Lisans — Örnek Üniversitesi, 2015 – 2019\n\n\n\nYETENEKLER\n\nJavaScript, TypeScript, React, Node.js, PostgreSQL, Docker, AWS, Git\n\n",
+   "pages": null,
+   "images": 0,
+   "tables": 0
+  },
+  "results": {
+   "none": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "info",
+      "id": "jd",
+      "status": "warn",
+      "weight": 0,
+      "p": {}
+     }
+    ],
+    "score": 97,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100
+    },
+    "wc": 115,
+    "kw": null,
+    "reqs": null,
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "englishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 80,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 40
+    },
+    "wc": 115,
+    "kw": {
+     "found": [
+      "typescript",
+      "rest api",
+      "react",
+      "ci/cd"
+     ],
+     "missing": [
+      "design system",
+      "storybook",
+      "storyblok",
+      "next.js",
+      "graphql",
+      "sap"
+     ],
+     "other": [
+      {
+       "name": "Computer",
+       "inCv": false
+      },
+      {
+       "name": "Science",
+       "inCv": false
+      },
+      {
+       "name": "Commerce",
+       "inCv": false
+      }
+     ],
+     "pct": 40
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 5,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "turkishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 98,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 100
+    },
+    "wc": 115,
+    "kw": {
+     "found": [
+      "javascript",
+      "postgresql",
+      "node.js",
+      "docker"
+     ],
+     "missing": [],
+     "other": [
+      {
+       "name": "Geliştirici",
+       "inCv": true
+      },
+      {
+       "name": "Bilgisayar",
+       "inCv": true
+      },
+      {
+       "name": "Mühendisliği",
+       "inCv": true
+      }
+     ],
+     "pct": 100
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 3,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "english"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "german": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 75,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 25
+    },
+    "wc": 115,
+    "kw": {
+     "found": [
+      "typescript",
+      "react"
+     ],
+     "missing": [
+      "und",
+      "für",
+      "wir",
+      "mit",
+      "die",
+      "ein"
+     ],
+     "other": [
+      {
+       "name": "Entwickler",
+       "inCv": false
+      },
+      {
+       "name": "Berlin",
+       "inCv": false
+      },
+      {
+       "name": "Entwicklung",
+       "inCv": false
+      },
+      {
+       "name": "Anwendung",
+       "inCv": false
+      },
+      {
+       "name": "Arbeitsumgebung",
+       "inCv": false
+      },
+      {
+       "name": "Werkzeugen",
+       "inCv": false
+      },
+      {
+       "name": "Kenntnisse",
+       "inCv": false
+      },
+      {
+       "name": "Stelle",
+       "inCv": false
+      }
+     ],
+     "pct": 25
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "englishWithDutch": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 115,
+    "kw": {
+     "found": [],
+     "missing": [
+      "google analytics",
+      "seo",
+      "een",
+      "met",
+      "van"
+     ],
+     "other": [
+      {
+       "name": "Amsterdam",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "nonTechnical": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 115,
+    "kw": {
+     "found": [],
+     "missing": [
+      "supervisor",
+      "store",
+      "retail",
+      "cashiers",
+      "merchandising",
+      "inventory"
+     ],
+     "other": [
+      {
+       "name": "Marta",
+       "inCv": false
+      },
+      {
+       "name": "Nordstrand",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 2,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 0.5
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "polishLanguage": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "tables",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.docx"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 115,
+    "kw": {
+     "found": [],
+     "missing": [
+      "hubspot"
+     ],
+     "other": [
+      {
+       "name": "Support",
+       "inCv": false
+      },
+      {
+       "name": "Agent",
+       "inCv": false
+      },
+      {
+       "name": "Polish",
+       "inCv": false
+      },
+      {
+       "name": "PhD",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "french"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "polish"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   }
+  }
+ },
+ "ornek_cv.pdf": {
+  "doc": {
+   "text": "Ayşe Yılmaz\nİstanbul | ayse.yilmaz@example.com | +90 555 123 45 67 | linkedin.com/in/ayseyil\nmaz\nÖZET\n5 yıllık deneyime sahip yazılım geliştirici. React, Node.js ve PostgreSQL ile öl\nçeklenebilir web uygulamaları geliştirdim.\nİŞ DENEYİMİ\nKıdemli Yazılım Geliştirici — Örnek Teknoloji A.Ş.\n03/2021 – Günümüz\n- Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.\n- 6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.\n- CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.\nYazılım Geliştirici — Deneme Yazılım Ltd.\n06/2019 – 02/2021\n- 200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.\n- REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.\nEĞİTİM\nBilgisayar Mühendisliği, Lisans — Örnek Üniversitesi, 2015 – 2019\nYETENEKLER\nJavaScript, TypeScript, React, Node.js, PostgreSQL, Docker, AWS, Git\n\n",
+   "pages": 1,
+   "images": 0,
+   "columns": false,
+   "multiColRatio": 0
+  },
+  "results": {
+   "none": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "info",
+      "id": "jd",
+      "status": "warn",
+      "weight": 0,
+      "p": {}
+     }
+    ],
+    "score": 97,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100
+    },
+    "wc": 117,
+    "kw": null,
+    "reqs": null,
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "englishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 80,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 40
+    },
+    "wc": 117,
+    "kw": {
+     "found": [
+      "typescript",
+      "rest api",
+      "react",
+      "ci/cd"
+     ],
+     "missing": [
+      "design system",
+      "storybook",
+      "storyblok",
+      "next.js",
+      "graphql",
+      "sap"
+     ],
+     "other": [
+      {
+       "name": "Computer",
+       "inCv": false
+      },
+      {
+       "name": "Science",
+       "inCv": false
+      },
+      {
+       "name": "Commerce",
+       "inCv": false
+      }
+     ],
+     "pct": 40
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 5,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "turkishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 98,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 100
+    },
+    "wc": 117,
+    "kw": {
+     "found": [
+      "javascript",
+      "postgresql",
+      "node.js",
+      "docker"
+     ],
+     "missing": [],
+     "other": [
+      {
+       "name": "Geliştirici",
+       "inCv": true
+      },
+      {
+       "name": "Bilgisayar",
+       "inCv": true
+      },
+      {
+       "name": "Mühendisliği",
+       "inCv": true
+      }
+     ],
+     "pct": 100
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 3,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "english"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "german": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 75,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 25
+    },
+    "wc": 117,
+    "kw": {
+     "found": [
+      "typescript",
+      "react"
+     ],
+     "missing": [
+      "und",
+      "für",
+      "wir",
+      "mit",
+      "die",
+      "ein"
+     ],
+     "other": [
+      {
+       "name": "Entwickler",
+       "inCv": false
+      },
+      {
+       "name": "Berlin",
+       "inCv": false
+      },
+      {
+       "name": "Entwicklung",
+       "inCv": false
+      },
+      {
+       "name": "Anwendung",
+       "inCv": false
+      },
+      {
+       "name": "Arbeitsumgebung",
+       "inCv": false
+      },
+      {
+       "name": "Werkzeugen",
+       "inCv": false
+      },
+      {
+       "name": "Kenntnisse",
+       "inCv": false
+      },
+      {
+       "name": "Stelle",
+       "inCv": false
+      }
+     ],
+     "pct": 25
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "englishWithDutch": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 117,
+    "kw": {
+     "found": [],
+     "missing": [
+      "google analytics",
+      "seo",
+      "een",
+      "met",
+      "van"
+     ],
+     "other": [
+      {
+       "name": "Amsterdam",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "nonTechnical": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 117,
+    "kw": {
+     "found": [],
+     "missing": [
+      "supervisor",
+      "store",
+      "retail",
+      "cashiers",
+      "merchandising",
+      "inventory"
+     ],
+     "other": [
+      {
+       "name": "Marta",
+       "inCv": false
+      },
+      {
+       "name": "Nordstrand",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 2,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 0.5
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "polishLanguage": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 117
+      }
+     },
+     {
+      "cat": "format",
+      "id": "columns",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "pct": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "images",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "ext": "pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.pdf"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.03"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 117,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 100,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 117,
+    "kw": {
+     "found": [],
+     "missing": [
+      "hubspot"
+     ],
+     "other": [
+      {
+       "name": "Support",
+       "inCv": false
+      },
+      {
+       "name": "Agent",
+       "inCv": false
+      },
+      {
+       "name": "Polish",
+       "inCv": false
+      },
+      {
+       "name": "PhD",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "french"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "polish"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   }
+  }
+ },
+ "ornek_cv.txt": {
+  "doc": {
+   "text": "Ayşe Yılmaz\nİstanbul | ayse.yilmaz@example.com | +90 555 123 45 67 | linkedin.com/in/ayseyilmaz\n\nÖZET\n5 yıllık deneyime sahip yazılım geliştirici. React, Node.js ve PostgreSQL ile ölçeklenebilir web uygulamaları geliştirdim.\n\nİŞ DENEYİMİ\nKıdemli Yazılım Geliştirici — Örnek Teknoloji A.Ş.\n03/2021 – Günümüz\n- Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.\n- 6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.\n- CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.\n\nYazılım Geliştirici — Deneme Yazılım Ltd.\n06/2019 – 02/2021\n- 200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.\n- REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.\n\nEĞİTİM\nBilgisayar Mühendisliği, Lisans — Örnek Üniversitesi, 2015 – 2019\n\nYETENEKLER\nJavaScript, TypeScript, React, Node.js, PostgreSQL, Docker, AWS, Git\n",
+   "pages": null
+  },
+  "results": {
+   "none": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "info",
+      "id": "jd",
+      "status": "warn",
+      "weight": 0,
+      "p": {}
+     }
+    ],
+    "score": 95,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100
+    },
+    "wc": 115,
+    "kw": null,
+    "reqs": null,
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "englishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 79,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100,
+     "keywords": 40
+    },
+    "wc": 115,
+    "kw": {
+     "found": [
+      "typescript",
+      "rest api",
+      "react",
+      "ci/cd"
+     ],
+     "missing": [
+      "design system",
+      "storybook",
+      "storyblok",
+      "next.js",
+      "graphql",
+      "sap"
+     ],
+     "other": [
+      {
+       "name": "Computer",
+       "inCv": false
+      },
+      {
+       "name": "Science",
+       "inCv": false
+      },
+      {
+       "name": "Commerce",
+       "inCv": false
+      }
+     ],
+     "pct": 40
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 5,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "turkishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 97,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100,
+     "keywords": 100
+    },
+    "wc": 115,
+    "kw": {
+     "found": [
+      "javascript",
+      "postgresql",
+      "node.js",
+      "docker"
+     ],
+     "missing": [],
+     "other": [
+      {
+       "name": "Geliştirici",
+       "inCv": true
+      },
+      {
+       "name": "Bilgisayar",
+       "inCv": true
+      },
+      {
+       "name": "Mühendisliği",
+       "inCv": true
+      }
+     ],
+     "pct": 100
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 3,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "english"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "german": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 74,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100,
+     "keywords": 25
+    },
+    "wc": 115,
+    "kw": {
+     "found": [
+      "typescript",
+      "react"
+     ],
+     "missing": [
+      "und",
+      "für",
+      "wir",
+      "mit",
+      "die",
+      "ein"
+     ],
+     "other": [
+      {
+       "name": "Entwickler",
+       "inCv": false
+      },
+      {
+       "name": "Berlin",
+       "inCv": false
+      },
+      {
+       "name": "Entwicklung",
+       "inCv": false
+      },
+      {
+       "name": "Anwendung",
+       "inCv": false
+      },
+      {
+       "name": "Arbeitsumgebung",
+       "inCv": false
+      },
+      {
+       "name": "Werkzeugen",
+       "inCv": false
+      },
+      {
+       "name": "Kenntnisse",
+       "inCv": false
+      },
+      {
+       "name": "Stelle",
+       "inCv": false
+      }
+     ],
+     "pct": 25
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "englishWithDutch": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 67,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 115,
+    "kw": {
+     "found": [],
+     "missing": [
+      "google analytics",
+      "seo",
+      "een",
+      "met",
+      "van"
+     ],
+     "other": [
+      {
+       "name": "Amsterdam",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "nonTechnical": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 67,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 115,
+    "kw": {
+     "found": [],
+     "missing": [
+      "supervisor",
+      "store",
+      "retail",
+      "cashiers",
+      "merchandising",
+      "inventory"
+     ],
+     "other": [
+      {
+       "name": "Marta",
+       "inCv": false
+      },
+      {
+       "name": "Nordstrand",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 2,
+       "have": 7.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 0.5
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   },
+   "polishLanguage": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 115
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "ornek_cv.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": true,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 115,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 0
+      },
+      "ratio": 1
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "pass",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 0
+      },
+      "ratio": 1
+     }
+    ],
+    "score": 67,
+    "subs": {
+     "format": 94,
+     "structure": 92,
+     "content": 100,
+     "keywords": 0
+    },
+    "wc": 115,
+    "kw": {
+     "found": [],
+     "missing": [
+      "hubspot"
+     ],
+     "other": [
+      {
+       "name": "Support",
+       "inCv": false
+      },
+      {
+       "name": "Agent",
+       "inCv": false
+      },
+      {
+       "name": "Polish",
+       "inCv": false
+      },
+      {
+       "name": "PhD",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "french"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "polish"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Ödeme altyapısını yeniden tasarladım ve hata oranını %35 azalttım.",
+      "issues": []
+     },
+     {
+      "text": "6 kişilik ekibe liderlik ettim, sprint planlamalarını yönettim.",
+      "issues": []
+     },
+     {
+      "text": "CI/CD süreçlerini otomatikleştirerek dağıtım süresini %50 kısalttım.",
+      "issues": []
+     },
+     {
+      "text": "200 bin kullanıcılı mobil uygulamanın backend servislerini geliştirdim.",
+      "issues": []
+     },
+     {
+      "text": "REST API performansını optimize ettim, yanıt süresini %40 iyileştirdim.",
+      "issues": []
+     }
+    ]
+   }
+  }
+ },
+ "sample_cv_en.txt": {
+  "doc": {
+   "text": "John Carter\nLondon | john.carter@example.com | +44 7700 900123\n\nSUMMARY\nMarketing specialist with experience in SEO and content strategy.\n\nWORK EXPERIENCE\nContent Marketing Manager — Example Media Ltd\nJan 2021 – Present\n• Led a team of 4 writers and grew organic traffic by 65% in 12 months.\n• Responsible for the company blog and social media channels.\n• Worked on website content.\n\nMarketing Assistant — Sample Agency\nJun 2018 – Dec 2020\n• Managed paid search campaigns with a monthly budget of £20k.\n• Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.\n\nEDUCATION\nBA Marketing, University of Leeds, 2015 – 2018\n\nSKILLS\nSEO, Google Analytics, Ahrefs, Content Strategy, WordPress\n",
+   "pages": null
+  },
+  "results": {
+   "none": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "info",
+      "id": "jd",
+      "status": "warn",
+      "weight": 0,
+      "p": {}
+     }
+    ],
+    "score": 80,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40
+    },
+    "wc": 136,
+    "kw": null,
+    "reqs": null,
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   },
+   "englishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     }
+    ],
+    "score": 56,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40,
+     "keywords": 0
+    },
+    "wc": 136,
+    "kw": {
+     "found": [],
+     "missing": [
+      "design system",
+      "typescript",
+      "storybook",
+      "storyblok",
+      "rest api",
+      "next.js",
+      "graphql",
+      "react",
+      "ci/cd",
+      "sap"
+     ],
+     "other": [
+      {
+       "name": "Computer",
+       "inCv": false
+      },
+      {
+       "name": "Science",
+       "inCv": false
+      },
+      {
+       "name": "Commerce",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 5,
+       "have": 8.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "german"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   },
+   "turkishTech": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     }
+    ],
+    "score": 56,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40,
+     "keywords": 0
+    },
+    "wc": 136,
+    "kw": {
+     "found": [],
+     "missing": [
+      "javascript",
+      "postgresql",
+      "node.js",
+      "docker"
+     ],
+     "other": [
+      {
+       "name": "Geliştirici",
+       "inCv": false
+      },
+      {
+       "name": "Bilgisayar",
+       "inCv": false
+      },
+      {
+       "name": "Mühendisliği",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 3,
+       "have": 8.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "english"
+      },
+      "status": "ok"
+     },
+     {
+      "id": "license",
+      "p": {},
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   },
+   "german": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     }
+    ],
+    "score": 56,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40,
+     "keywords": 0
+    },
+    "wc": 136,
+    "kw": {
+     "found": [],
+     "missing": [
+      "typescript",
+      "react",
+      "und",
+      "für",
+      "wir",
+      "mit",
+      "die",
+      "ein"
+     ],
+     "other": [
+      {
+       "name": "Entwickler",
+       "inCv": false
+      },
+      {
+       "name": "Berlin",
+       "inCv": false
+      },
+      {
+       "name": "Entwicklung",
+       "inCv": false
+      },
+      {
+       "name": "Anwendung",
+       "inCv": false
+      },
+      {
+       "name": "Arbeitsumgebung",
+       "inCv": false
+      },
+      {
+       "name": "Werkzeugen",
+       "inCv": false
+      },
+      {
+       "name": "Kenntnisse",
+       "inCv": false
+      },
+      {
+       "name": "Stelle",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "adLang",
+      "p": {
+       "ad": "german",
+       "cv": "english"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 1
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   },
+   "englishWithDutch": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     }
+    ],
+    "score": 68,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40,
+     "keywords": 40
+    },
+    "wc": 136,
+    "kw": {
+     "found": [
+      "google analytics",
+      "seo"
+     ],
+     "missing": [
+      "een",
+      "met",
+      "van"
+     ],
+     "other": [
+      {
+       "name": "Amsterdam",
+       "inCv": false
+      }
+     ],
+     "pct": 40
+    },
+    "reqs": [
+     {
+      "id": "adPart",
+      "p": {
+       "ad": "dutch"
+      },
+      "status": "unknown"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   },
+   "nonTechnical": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     }
+    ],
+    "score": 56,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40,
+     "keywords": 0
+    },
+    "wc": 136,
+    "kw": {
+     "found": [],
+     "missing": [
+      "supervisor",
+      "store",
+      "retail",
+      "cashiers",
+      "merchandising",
+      "inventory"
+     ],
+     "other": [
+      {
+       "name": "Marta",
+       "inCv": false
+      },
+      {
+       "name": "Nordstrand",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "years",
+      "p": {
+       "need": 2,
+       "have": 8.6
+      },
+      "status": "ok"
+     },
+     {
+      "id": "degree",
+      "p": {
+       "need": 0.5
+      },
+      "status": "ok"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   },
+   "polishLanguage": {
+    "checks": [
+     {
+      "cat": "format",
+      "id": "readable",
+      "status": "pass",
+      "weight": 25,
+      "p": {
+       "wc": 136
+      }
+     },
+     {
+      "cat": "format",
+      "id": "chars",
+      "status": "pass",
+      "weight": 4,
+      "p": {
+       "n": 0
+      }
+     },
+     {
+      "cat": "format",
+      "id": "format",
+      "status": "warn",
+      "weight": 5,
+      "p": {
+       "ext": "txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filename",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "name": "sample_cv_en.txt"
+      }
+     },
+     {
+      "cat": "format",
+      "id": "filesize",
+      "status": "pass",
+      "weight": 3,
+      "p": {
+       "mb": "0.00"
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "contact",
+      "status": "pass",
+      "weight": 12,
+      "p": {
+       "li": false,
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "linkedin",
+      "status": "warn",
+      "weight": 2,
+      "p": {}
+     },
+     {
+      "cat": "structure",
+      "id": "sections",
+      "status": "pass",
+      "weight": 15,
+      "p": {
+       "found": [
+        "summary",
+        "experience",
+        "education",
+        "skills"
+       ],
+       "missing": []
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "length",
+      "status": "warn",
+      "weight": 6,
+      "p": {
+       "wc": 136,
+       "short": true
+      }
+     },
+     {
+      "cat": "structure",
+      "id": "dates",
+      "status": "pass",
+      "weight": 5,
+      "p": {
+       "n": 5
+      }
+     },
+     {
+      "cat": "content",
+      "id": "bulletNumbers",
+      "status": "warn",
+      "weight": 15,
+      "p": {
+       "total": 5,
+       "without": 3
+      },
+      "ratio": 0.4
+     },
+     {
+      "cat": "content",
+      "id": "bulletVerbs",
+      "status": "warn",
+      "weight": 10,
+      "p": {
+       "total": 5,
+       "bad": 3
+      },
+      "ratio": 0.4
+     }
+    ],
+    "score": 56,
+    "subs": {
+     "format": 94,
+     "structure": 90,
+     "content": 40,
+     "keywords": 0
+    },
+    "wc": 136,
+    "kw": {
+     "found": [],
+     "missing": [
+      "hubspot"
+     ],
+     "other": [
+      {
+       "name": "Support",
+       "inCv": false
+      },
+      {
+       "name": "Agent",
+       "inCv": false
+      },
+      {
+       "name": "Polish",
+       "inCv": false
+      },
+      {
+       "name": "PhD",
+       "inCv": false
+      }
+     ],
+     "pct": 0
+    },
+    "reqs": [
+     {
+      "id": "degree",
+      "p": {
+       "need": 2
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "french"
+      },
+      "status": "miss"
+     },
+     {
+      "id": "lang",
+      "p": {
+       "key": "polish"
+      },
+      "status": "miss"
+     }
+    ],
+    "bullets": [
+     {
+      "text": "Led a team of 4 writers and grew organic traffic by 65% in 12 months.",
+      "issues": []
+     },
+     {
+      "text": "Responsible for the company blog and social media channels.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     },
+     {
+      "text": "Worked on website content.",
+      "issues": [
+       "noNumber",
+       "weak",
+       "short"
+      ]
+     },
+     {
+      "text": "Managed paid search campaigns with a monthly budget of £20k.",
+      "issues": []
+     },
+     {
+      "text": "Helped the sales team with presentations and various other tasks that came up during the week, including preparing reports, coordinating with designers, updating spreadsheets and attending client meetings when required by the account managers.",
+      "issues": [
+       "noNumber",
+       "weak"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

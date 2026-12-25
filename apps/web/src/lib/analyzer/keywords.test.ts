@@ -1,0 +1,87 @@
+import { describe, expect, it } from "vitest";
+import { matchKeywords } from "./keywords";
+
+describe("matchKeywords", () => {
+  it("does not match a skill on its first letters", () => {
+    const jobAd = "Salesforce, Directus, Contentful, microservices, Cloudflare, serverless and responsive design";
+    const cv = "Sales director responsible for content, Microsoft Office, cloud storage and servers";
+    expect(matchKeywords(jobAd, cv)).toMatchObject({ found: [], percent: 0 });
+  });
+
+  it("matches a skill with a Turkish suffix", () => {
+    expect(matchKeywords("Salesforce, Docker, React", "Salesforceu kullandım, Docker'da çalıştım").found).toEqual([
+      "Salesforce",
+      "Docker",
+    ]);
+  });
+
+  it.each([
+    ["microservices", "microservice architecture"],
+    ["payments", "payment gateway"],
+    ["prototyping", "built a prototype"],
+    ["wireframing", "drew a wireframe"],
+    ["debugging", "debugged a crash"],
+    ["mentoring", "mentorship"],
+    ["accessibility", "accessible forms"],
+    ["documentation", "documented the API"],
+    ["design tokens", "a design token"],
+    ["animation", "animate page transitions"],
+    ["i18n", "localized the app"],
+    ["progressive web app", "progressive web apps"],
+  ])("finds %s in a CV that says %j", (skill, cv) => {
+    expect(matchKeywords(`${skill}, Zustand, Redux`, cv).found).toHaveLength(1);
+  });
+
+  it.each([
+    ["Excel", "She excels at sales"],
+    ["Ruby on Rails", "Rail industry"],
+    ["Java", "JavaScript"],
+  ])("does not find %s in a CV that says %j", (skill, cv) => {
+    expect(matchKeywords(`${skill}, Zustand, Redux`, cv).found).toEqual([]);
+  });
+
+  it.each([
+    [
+      "drivers reports invoices vehicles deliveries cleaning training planning",
+      "driver, report, invoice, vehicle, delivery, cleaned, trained, planned",
+    ],
+    ["satışları planlama raporlama mağazalar için ve", "satış, planladım, raporladım, mağaza"],
+  ])("matches word forms in the non-technical ad %j", (words, cv) => {
+    expect(matchKeywords(`${words}\n${words}`, cv)).toMatchObject({ missing: [], percent: 100 });
+  });
+
+  it("does not take 'market' for marketing", () => {
+    expect(matchKeywords("marketing events\nmarketing events", "Worked at a market").found).toEqual([]);
+  });
+
+  it("matches other forms of frequent words in non-technical ads", () => {
+    const jobAd = "scheduling cashiers and merchandising\nscheduling cashiers and merchandising";
+    const { found, missing } = matchKeywords(jobAd, "Scheduled 12 people and trained a cashier");
+    expect(found.sort()).toEqual(["cashiers", "scheduling"]);
+    expect(missing).toEqual(["merchandising"]);
+  });
+
+  it("lists a product name even when it contains the letters of a known skill", () => {
+    const names = matchKeywords("We use AI and Mailchimp, Docker, React", "").other.map(({ name }) => name);
+    expect(names).toContain("Mailchimp");
+  });
+
+  it("lists names that are not known skills, but not the nouns of a German ad", () => {
+    expect(matchKeywords("We use React with Contoso.", "Contoso").other).toEqual([{ name: "Contoso", inCv: true }]);
+    const germanAd =
+      "Wir suchen einen Entwickler mit Erfahrung in React und Docker für unser Team. Sie arbeiten mit der Entwicklung und sind für die Funktionen verantwortlich.";
+    expect(matchKeywords(germanAd, "").other).toEqual([]);
+  });
+
+  it("uses only known skills in ads that are partly in another language", () => {
+    const germanAd =
+      "Wir suchen einen Entwickler mit React für unser Team. Wir arbeiten mit Kunden und wir sind für die Entwicklung verantwortlich, und die Arbeit ist gut.";
+    const mixedAd = `We need a developer with Docker for the team and the office in the city.\nWij zoeken een ontwikkelaar met ervaring van het vak en een team van de stad, met een plan voor de klant.`;
+    expect(matchKeywords(germanAd, "React")).toMatchObject({ found: ["React"], missing: [], percent: 100 });
+    expect(matchKeywords(mixedAd, "")).toMatchObject({ missing: ["Docker"], percent: 0 });
+  });
+
+  it("has no percentage when the ad contains nothing to compare", () => {
+    expect(matchKeywords("Apply now.", "React").percent).toBeNull();
+  });
+});

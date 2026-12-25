@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import "./variables.css";
+
+@layer base {
+  /* Follows the system theme unless the user picks one, which sets <html data-theme>. */
+  :root { color-scheme: light dark; }
+  :root[data-theme="light"] { color-scheme: light; }
+  :root[data-theme="dark"] { color-scheme: dark; }
+
+  body {
+    min-height: 100vh;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--color-ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, color-mix(in srgb, var(--color-primary) 12%, transparent), transparent 60%),
+      radial-gradient(900px 400px at 100% 0%, color-mix(in srgb, var(--color-primary-2) 10%, transparent), transparent 60%),
+      var(--color-canvas);
+  }
+
+  :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  /* On paper: light colors, every tab and accordion open, and no list item split between two pages. */
+  @media print {
+    :root, :root[data-theme] {
+      color-scheme: light;
+      print-color-adjust: exact; /* Without this, browsers leave out bars, badges and marks */
+    }
+
+    body { min-height: 0; background: none; }
+
+    /* A panel that first appears on paper would otherwise print its bars at the start of their animation */
+    *, *::before, *::after {
+      animation: none !important;
+      transition: none !important;
+      box-shadow: none !important;
+    }
+
+    [role="tabpanel"][hidden] { display: block !important; }
+    details::details-content { content-visibility: visible; }
+
+    :focus-visible { outline: none; }
+    h2, h3, h4, h2 + p { break-after: avoid; }
+    li { break-inside: avoid; }
+  }
+}
+
+@page { margin: 14mm; }
+
+/* Grows the clickable area to 44px without changing how the element looks. */
+@utility touch-target {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    height: max(100%, 44px);
+    translate: 0 -50%;
+  }
+}
