@@ -10,7 +10,7 @@ export function AccordionItem({ title, children }: AccordionItemProps) {
         {title}
         <span
           aria-hidden="true"
-          className="text-xl leading-none font-normal text-faint print:hidden transition-transform duration-250 ease-out-soft group-open:rotate-45"
+          className="shrink-0 self-start text-xl leading-none font-normal text-faint print:hidden transition-transform duration-250 ease-out-soft group-open:rotate-45"
         >
           +
         </span>

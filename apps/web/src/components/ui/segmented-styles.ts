@@ -1,4 +1,4 @@
-/** Shared look of button groups, whether they are built from radio inputs or links. */
+/** Shared look of button groups, built from radio inputs or tabs. */
 export const segmentedTrack = "grid auto-cols-fr grid-flow-col rounded-[10px] bg-sunken p-[3px]";
 
 export const segmentedItem =

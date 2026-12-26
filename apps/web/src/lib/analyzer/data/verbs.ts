@@ -1,19 +1,15 @@
 import { foldAll } from "../text";
 
-/** Strong action phrases to look for anywhere in the text (Turkish and English). */
+/** Strong action phrases to look for anywhere in the text. */
 export const ACTION_PHRASES = [
-  "geliştirdim", "yönettim", "tasarladım", "oluşturdum", "artırdım", "azalttım", "liderlik", "koordine",
-  "uyguladım", "başlattım", "iyileştirdim", "hazırladım", "analiz ettim", "kurdum", "sağladım", "yürüttüm",
-  "geliştirilmesi", "yönetimi", "optimize",
   "developed", "led", "managed", "designed", "built", "created", "increased", "reduced", "improved",
-  "implemented", "launched", "delivered", "achieved", "optimized", "coordinated", "analyzed", "automated",
+  "implemented", "launched", "delivered", "achieved", "optimize", "optimized", "coordinated", "analyzed", "automated",
 ];
 export const ACTION_PHRASES_FOLDED = foldAll(ACTION_PHRASES);
 
 /** Weak phrases that describe a duty instead of a result. */
 export const WEAK_PHRASES_FOLDED = foldAll([
-  "sorumlu", "sorumluluğ", "görev aldım", "yardımcı oldum", "destek oldum", "ilgilendim", "katkıda bulundum",
-  "responsible for", "worked on", "helped", "assisted", "duties included", "involved in", "tasked with", "participated in"
+  "responsible for", "worked on", "helped", "assisted", "duties included", "involved in", "tasked with", "participated in",
 ]);
 
 const ENGLISH_VERBS = `
@@ -34,7 +30,7 @@ const ENGLISH_VERBS = `
 `.trim().split(/\s+/);
 
 const ENGLISH_IRREGULAR_FORMS = `
-  led built grew drove wrote written ran won cut set oversaw overseen spoke taught brought sought made shot
+  led built rebuilt grew drove wrote written ran won cut set oversaw overseen spoke taught brought sought made shot
   began begun undertook undertaken held
 `.trim().split(/\s+/);
 

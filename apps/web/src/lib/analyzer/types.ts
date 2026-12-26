@@ -97,6 +97,8 @@ export type TextLine = {
 
 export type AnalysisResult = {
   document: CvDocument;
+  /** The rules are made for English, so a CV in another language gets a misleading score. */
+  isEnglish: boolean;
   wordCount: number;
   score: number;
   subscores: { format: number; structure: number; content: number; keywords?: number };

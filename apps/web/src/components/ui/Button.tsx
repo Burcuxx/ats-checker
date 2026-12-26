@@ -5,7 +5,6 @@ const variants = {
   primary:
     "rounded-xl bg-linear-135 from-primary to-primary-2 px-6.5 py-3 text-[15px] text-on-primary shadow-lg shadow-primary/35 hover:enabled:-translate-y-px disabled:bg-sunken disabled:bg-none disabled:text-muted disabled:opacity-100 disabled:shadow-none disabled:ring-1 disabled:ring-line disabled:ring-inset",
   soft: "rounded-[10px] bg-primary-soft px-4 py-2.5 text-sm text-primary hover:enabled:bg-primary/20",
-  outline: "rounded-[10px] border border-line bg-sunken px-4 py-2 text-sm text-ink hover:enabled:border-primary/45",
 };
 
 type ButtonProps = ComponentProps<"button"> & {

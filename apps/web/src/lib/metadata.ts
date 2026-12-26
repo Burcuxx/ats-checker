@@ -1,18 +1,10 @@
 import type { Metadata } from "next";
-import { LOCALE_PATHS, MESSAGES, type Locale } from "@/i18n";
 
 const SITE_URL = "https://burcuxx.github.io/ats-checker";
 
-const urlOf = (locale: Locale) => SITE_URL + LOCALE_PATHS[locale];
+type PageText = { title: string; description: string };
 
-export function homeMetadata(locale: Locale): Metadata {
-  const { title, description } = MESSAGES[locale].meta;
-  return {
-    title,
-    description,
-    alternates: {
-      canonical: urlOf(locale),
-      languages: { en: urlOf("en"), tr: urlOf("tr"), "x-default": urlOf("en") },
-    },
-  };
+/** @param path the page's address inside the site, with a slash at both ends */
+export function pageMetadata(path: string, { title, description }: PageText): Metadata {
+  return { title, description, alternates: { canonical: SITE_URL + path } };
 }

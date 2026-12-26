@@ -1,14 +1,14 @@
 import { LANGUAGE_KEYS, LANGUAGE_NAMES, type LanguageKey } from "./data/languages";
 import { highestDegree, lowestDegree } from "./degrees";
 import { experienceYears } from "./experience";
-import { detectLanguages, mentionsPolishLanguage } from "./languages";
+import { detectLanguages, looksEnglish, mentionsPolishLanguage } from "./languages";
 import type { CvSections } from "./sections";
-import { detectTextLanguage, fold, hasTerm, looksEnglish } from "./text";
+import { fold, hasTerm } from "./text";
 import type { Requirement } from "./types";
 
 /** In a range ("3-5 years"), the lower number is what the ad requires. */
-const YEARS = /(?<!\d)(\d{1,2})\s*\+?\s*(?:(?:[-–—]|to|ila)\s*\d+\s*\+?\s*)?(?:yil|sene|years?|yrs)/g;
-const DRIVING_LICENSE = /ehliyet|sürücü belgesi|driving licen|driver'?s licen/;
+const YEARS = /(?<!\d)(\d{1,2})\s*\+?\s*(?:(?:[-–—]|to)\s*\d+\s*\+?\s*)?(?:years?|yrs)/g;
+const DRIVING_LICENSE = /driving licen|driver'?s licen/;
 /** Allows for rounding in dates (years). */
 const YEARS_TOLERANCE = 0.25;
 
@@ -37,13 +37,13 @@ function degreeRequirement(foldedAd: string, foldedCv: string): Requirement[] {
 }
 
 function languageRequirements(jobAd: string, foldedAd: string, cvText: string, foldedCv: string): Requirement[] {
-  // The ad's own language is not listed as a requirement
-  const adLanguage = detectTextLanguage(jobAd) === "tr" ? "turkish" : "english";
+  // An English ad does not have to ask for English. withAdLanguage handles ads in other languages
+  const adIsEnglish = (detectLanguages(jobAd).main ?? "english") === "english";
   const cvIsEnglish = looksEnglish(cvText);
 
   return LANGUAGE_KEYS.filter((language) => {
     const isAsked = mentions(foldedAd, language) || (language === "polish" && mentionsPolishLanguage(jobAd));
-    return isAsked && language !== adLanguage;
+    return isAsked && !(language === "english" && adIsEnglish);
   }).map((language) => {
     const isKnown =
       mentions(foldedCv, language) ||

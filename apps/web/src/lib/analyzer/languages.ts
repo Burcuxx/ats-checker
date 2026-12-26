@@ -61,3 +61,9 @@ export function detectLanguages(text: string): DetectedLanguages {
   );
   return { main: first.language, second: second?.language ?? null };
 }
+
+/** Also accepts a text that is too short to detect, as long as it has an English function word. */
+export function looksEnglish(text: string): boolean {
+  const { main } = detectLanguages(text);
+  return main === "english" || (main === null && /\b(and|the|with|for|of)\b/i.test(text));
+}

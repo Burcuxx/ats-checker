@@ -26,9 +26,24 @@ const withoutKeywords = (result: object) => ({
   subs: { ...(result as { subs: object }).subs, keywords: undefined },
 });
 
+const readSample = async (fileName: string) =>
+  readCvFile(new File([await readFile(SAMPLES_DIR + fileName)], fileName));
+
 describe.each(Object.entries(legacyResults))("%s", (fileName, { doc, results }) => {
+  it("reads the same text as the original engine", async () => {
+    const actual = toLegacyShape(analyzeCv(await readSample(fileName))).doc;
+    expect(JSON.parse(JSON.stringify(actual))).toEqual(doc);
+  });
+
+  it("knows whether the CV is in English", async () => {
+    expect(analyzeCv(await readSample(fileName)).isEnglish).toBe(!fileName.startsWith("ornek_cv"));
+  });
+
+  // The ornek_cv files are in Turkish. They only test reading, because the analysis is for English CVs.
+  if (!Object.keys(results).length) return;
+
   it.each(Object.entries(results))("matches the original engine for the %s job ad", async (jobAdId, expected) => {
-    const cv = await readCvFile(new File([await readFile(SAMPLES_DIR + fileName)], fileName));
+    const cv = await readSample(fileName);
     const actual = toLegacyShape(analyzeCv(cv, JOB_ADS[jobAdId as JobAdId], RECORDED_AT));
 
     const comparable = ADS_IN_OTHER_LANGUAGES.includes(jobAdId) ? withoutKeywords : (result: object) => result;

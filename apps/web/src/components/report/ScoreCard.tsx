@@ -2,7 +2,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { Meter } from "@/components/ui/Meter";
 import { ScoreGauge } from "@/components/ui/ScoreGauge";
-import type { ReportMessages } from "@/i18n/report";
+import type { ReportMessages } from "@/messages/report";
 import type { AnalysisResult } from "@/lib/analyzer";
 import { verdictOf } from "@/lib/report-level";
 

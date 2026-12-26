@@ -1,10 +1,10 @@
-import { useEffect, useId, useState, type FormEvent } from "react";
+import { useId, useState, type FormEvent } from "react";
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
 import { ScanOverlay } from "@/components/ui/ScanOverlay";
 import { SegmentedControl } from "@/components/ui/SegmentedControl";
 import { Textarea } from "@/components/ui/Textarea";
-import type { Messages } from "@/i18n";
+import type { Messages } from "@/messages";
 import { ACCEPTED_FILES, isSupportedCvFile, preloadCvReader, type CvReadErrorCode } from "@/lib/read-cv";
 import { FileField } from "./FileField";
 
@@ -35,13 +35,6 @@ export function CvForm({ messages, isScanning, error, onCvChange, onError, onSub
   const [jobAd, setJobAd] = useState("");
 
   const cv = source === "file" ? file : cvText.trim() && cvText;
-  const hasDraft = Boolean(file || cvText.trim() || jobAd.trim());
-
-  // Lets the header warn that switching language, which loads another page, clears the form
-  useEffect(() => {
-    document.documentElement.toggleAttribute("data-cv-draft", hasDraft);
-    return () => document.documentElement.removeAttribute("data-cv-draft");
-  }, [hasDraft]);
 
   function selectFile(selected: File) {
     if (!isSupportedCvFile(selected.name)) {

@@ -105,7 +105,6 @@ const SKILL_LIST: (string | Skill)[] = [
   "Product management", "User research", "Usability testing",
   { name: "Wireframing", spellings: ["wireframing", "wireframes"], cvForms: ["wireframe"] },
   { name: "Prototyping", spellings: ["prototyping", "prototypes"], cvForms: ["prototype"] },
-  "Proje yönetimi",
 ];
 
 /** Skills that count as keywords even when mentioned once, longest names first. */

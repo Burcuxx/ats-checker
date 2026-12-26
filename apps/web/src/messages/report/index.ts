@@ -1,12 +1,8 @@
 import type { Check, Fix, MissingRequirement, Requirement } from "@/lib/analyzer";
-import type { Locale } from "..";
-import { en } from "./en";
-import { tr } from "./tr";
 import type { MessageText, ReportMessages } from "./types";
 
+export { reportMessages } from "./report-messages";
 export type { MessageText, ReportMessages };
-
-export const REPORT_MESSAGES: Record<Locale, ReportMessages> = { en, tr };
 
 // The casts are needed because TypeScript cannot see that an item always matches the function under its id.
 

@@ -5,10 +5,11 @@ describe("headingOf", () => {
   it.each([
     ["WORK EXPERIENCE", "experience"],
     ["Technical Skills:", "skills"],
-    ["İŞ DENEYİMİ", "experience"],
+    ["Areas of Expertise", "skills"],
     ["Projects", "other"],
+    ["Hobbies", "other"],
+    ["EXPERİENCE", "experience"],
     ["Project Management", "other"],
-    ["Uzmanlık", "skills"],
     ["Leadership Experience", "experience"],
     ["Developer Experience", "experience"],
   ])("recognises %s as a heading", (line, section) => {
@@ -21,12 +22,8 @@ describe("headingOf", () => {
     "Project Manager, Acme",
     "Education Consultant",
     "Project Lead",
-    "Proje Yöneticisi",
-    "Eğitim Uzmanı",
-    "Proje Müdürü",
     "Project Accountant",
     "Project Associate",
-    "Proje Mimarı",
   ])("does not mistake the job title %s for a heading", (line) => {
     expect(headingOf(line)).toBeNull();
   });

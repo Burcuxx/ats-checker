@@ -1,10 +1,11 @@
 import { extractBullets, judgeBullet } from "./bullets";
 import { contentChecks, earnedRatio, formatChecks, MIN_READABLE_WORDS, missingJobAdCheck, structureChecks } from "./checks";
 import { matchKeywords } from "./keywords";
+import { detectLanguages, looksEnglish } from "./languages";
 import { checkRequirements } from "./requirements";
-import { splitSections } from "./sections";
+import { splitSections, type CvSections } from "./sections";
 import { annotateLines } from "./text-lines";
-import { detectTextLanguage, splitWords } from "./text";
+import { splitWords } from "./text";
 import type { AnalysisResult, Check, CvDocument } from "./types";
 
 const UNREADABLE_MAX_SCORE = 20;
@@ -21,6 +22,13 @@ function weightedScore(checks: Check[]): number {
   return total ? Math.round((earned / total) * 100) : 100;
 }
 
+/** A CV can be too short on full sentences to detect its language; then its headings tell. */
+function isEnglishCv(text: string, { byHeading }: CvSections, wordCount: number): boolean {
+  if (looksEnglish(text)) return true;
+  const isUnclear = detectLanguages(text).main === null;
+  return isUnclear && (wordCount < MIN_READABLE_WORDS || Object.keys(byHeading).length > 0);
+}
+
 /**
  * Scores a CV and, when a job ad is given, compares keywords and requirements.
  * `now` is used to measure ongoing jobs.
@@ -30,10 +38,9 @@ export function analyzeCv(document: CvDocument, jobAd = "", now = new Date()): A
   const hasJobAd = jobAd.trim() !== "";
   const wordCount = splitWords(text).length;
   const sections = splitSections(text);
-  const language = detectTextLanguage(text);
   const foundBullets = extractBullets(sections).map((bullet) => ({
     ...bullet,
-    issues: judgeBullet(bullet.text, language),
+    issues: judgeBullet(bullet.text),
   }));
   const bullets = foundBullets.map(({ text, issues }) => ({ text, issues }));
 
@@ -49,6 +56,7 @@ export function analyzeCv(document: CvDocument, jobAd = "", now = new Date()): A
 
   return {
     document,
+    isEnglish: isEnglishCv(text, sections, wordCount),
     wordCount,
     score:
       keywordScore === null ? cvScore : Math.round(cvScore * (1 - KEYWORD_SHARE) + keywordScore * KEYWORD_SHARE),

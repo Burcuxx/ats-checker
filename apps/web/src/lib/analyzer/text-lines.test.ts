@@ -52,14 +52,6 @@ describe("marks", () => {
     ]);
   });
 
-  it("marks Turkish capitals and suffixes", () => {
-    expect(marksOf("FİGMA ve Salesforce'u, salesforceu", "Figma, Salesforce ve Docker")).toEqual([
-      "keyword: FİGMA",
-      "keyword: Salesforce",
-      "keyword: salesforceu",
-    ]);
-  });
-
   it("marks other forms of a frequent word", () => {
     const jobAd = "You will plan deliveries for the store. The deliveries are daily.";
     expect(marksOf("Checked every delivery on time", jobAd)).toContain("keyword: delivery");

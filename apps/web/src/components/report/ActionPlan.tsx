@@ -3,7 +3,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { CheckIcon } from "@/components/ui/icons";
 import { Notice } from "@/components/ui/Notice";
-import { describeCheck, describeFix, type ReportMessages } from "@/i18n/report";
+import { describeCheck, describeFix, type ReportMessages } from "@/messages/report";
 import type { Check, Fix } from "@/lib/analyzer";
 import { cn } from "@/lib/cn";
 

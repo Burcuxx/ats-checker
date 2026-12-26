@@ -1,18 +1,18 @@
 import type { ReactNode } from "react";
-import type { Locale } from "@/i18n";
+import { SiteFooter } from "@/components/layout/SiteFooter";
+import { SiteHeader } from "@/components/layout/SiteHeader";
 import { themeScript } from "@/lib/theme";
-import { SiteHeader } from "./SiteHeader";
 import "@/styles/global.css";
 
-/** The <html> shell shared by the root layout of each language. */
-export function RootDocument({ locale, children }: { locale: Locale; children: ReactNode }) {
+export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     // data-theme is set before React loads, so a server/client mismatch is expected here
-    <html lang={locale} suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
-        <SiteHeader locale={locale} />
+        <SiteHeader />
         {children}
+        <SiteFooter />
       </body>
     </html>
   );

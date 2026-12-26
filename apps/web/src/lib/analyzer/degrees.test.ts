@@ -6,9 +6,10 @@ it.each([
   ["Master's degree", 2],
   ["Master’s degree", 2],
   ["Master of Science", 2],
-  ["Yüksek Lisans", 2],
   ["BSc Computer Science", 1],
   ["PhD in Physics", 3],
+  ["Associate degree", 0.5],
+  ["University graduate", 1],
   ["Scrum Master in Berlin", 0],
   ["Scrum Master", 0],
 ])("reads the level of %s", (text, level) => {

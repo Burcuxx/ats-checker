@@ -27,6 +27,9 @@ export type ReportMessages = {
   /** Printed under the title, so that saved reports can be told apart. */
   scannedOn: (date: Date) => string;
 
+  /** Shown above the score of a CV that is not in English. */
+  notEnglish: string;
+
   scoreLabel: string;
   levels: ByScore;
   levelsWithJobAd: ByScore;

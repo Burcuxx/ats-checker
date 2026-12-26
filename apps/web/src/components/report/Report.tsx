@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
+import { Notice } from "@/components/ui/Notice";
 import { Tabs } from "@/components/ui/Tabs";
-import type { ReportMessages } from "@/i18n/report";
+import type { ReportMessages } from "@/messages/report";
 import { buildActionPlan, type AnalysisResult } from "@/lib/analyzer";
 import { prefersReducedMotion } from "@/lib/motion";
 import { ActionPlan } from "./ActionPlan";
@@ -20,7 +21,7 @@ function scrollTo(element: HTMLElement | null) {
 }
 
 export function Report({ result, messages }: ReportProps) {
-  const { checks, bullets, keywords, requirements } = result;
+  const { checks, bullets, isEnglish, keywords, requirements } = result;
   const [tab, setTab] = useState<ReportTab>("plan");
   const [scannedAt] = useState(() => new Date()); // Every scan mounts a new report
   const cvName = result.document.file?.name;
@@ -58,6 +59,11 @@ export function Report({ result, messages }: ReportProps) {
           {cvName && `${cvName} · `}
           {messages.scannedOn(scannedAt)}
         </p>
+        {!isEnglish && (
+          <div className="mb-4">
+            <Notice tone="warn">{messages.notEnglish}</Notice>
+          </div>
+        )}
         <ScoreCard result={result} messages={messages} />
       </section>
       <section ref={tabsRef} aria-label={messages.tabs.label} className="mt-7 scroll-mt-20">

@@ -1,7 +1,7 @@
 import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { Notice } from "@/components/ui/Notice";
-import type { ReportMessages } from "@/i18n/report";
+import type { ReportMessages } from "@/messages/report";
 import type { Bullet, BulletIssue } from "@/lib/analyzer";
 import { PrintTitle } from "./PrintTitle";
 

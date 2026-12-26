@@ -4,30 +4,18 @@ import type { SectionId } from "./types";
 type HeadingId = SectionId | "other";
 
 const HEADINGS: { id: HeadingId; keys: string[] }[] = [
-  {
-    id: "summary",
-    keys: ["özet", "profil", "hakkımda", "summary", "profile", "objective", "about me", "kariyer hedefi", "about"],
-  },
+  { id: "summary", keys: ["summary", "profile", "objective", "about me", "about"] },
   {
     id: "experience",
-    keys: [
-      "deneyim", "iş deneyimi", "tecrübe", "experience", "work experience", "employment",
-      "professional experience", "work history",
-    ],
+    keys: ["experience", "work experience", "employment", "professional experience", "work history"],
   },
-  { id: "education", keys: ["eğitim", "education", "öğrenim"] },
-  {
-    id: "skills",
-    keys: [
-      "yetenek", "beceri", "skills", "yetkinlik", "teknik beceriler", "competencies", "expertise", "uzmanlık",
-      "tech stack", "technologies", "teknolojiler",
-    ],
-  },
+  { id: "education", keys: ["education"] },
+  { id: "skills", keys: ["skills", "competencies", "expertise", "tech stack", "technologies"] },
   {
     id: "other",
     keys: [
-      "proje", "project", "sertifika", "certific", "diller", "languages", "referans", "reference", "hobi",
-      "interests", "gönüllü", "volunteer", "ödül", "award", "kurs", "course", "yayın", "publication",
+      "project", "certific", "languages", "reference", "hobby", "hobbies",
+      "interests", "volunteer", "award", "course", "publication",
     ],
   },
 ];
@@ -40,10 +28,6 @@ const JOB_TITLE_WORDS = new Set(
     "administrator", "representative", "executive", "supervisor", "advisor", "adviser", "researcher", "editor",
     "writer", "planner", "instructor", "tutor", "counselor", "counsellor",
     "accountant", "associate", "scientist", "technician", "translator", "agent", "clerk", "secretary", "lecturer",
-    "yönetici", "yöneticisi", "müdür", "müdürü", "uzman", "uzmanı", "mühendis", "mühendisi", "danışman",
-    "danışmanı", "koordinatör", "koordinatörü", "sorumlusu", "asistan", "asistanı", "öğretmen", "öğretmeni",
-    "eğitmen", "eğitmeni", "stajyer", "stajyeri", "lider", "lideri", "geliştirici", "geliştiricisi", "analist",
-    "analisti", "tasarımcı", "tasarımcısı", "direktör", "direktörü", "editör", "editörü", "mimar", "mimarı", "teknisyen", "teknisyeni", "muhasebeci",
   ]),
 );
 
@@ -68,7 +52,7 @@ function isJobTitle(foldedText: string): boolean {
 export function headingOf(line: string): HeadingId | null {
   const text = fold(line).replace(/[:\s]+$/, "");
   const wordCount = text.split(/\s+/).length;
-  const isAllCaps = line === line.toLocaleUpperCase("tr") && /\p{L}/u.test(line);
+  const isAllCaps = line === line.toUpperCase() && /\p{L}/u.test(line);
 
   const looksLikeHeading =
     text.length < 40 && wordCount <= 4 && !/\d/.test(text) && !/[.,;]$/.test(text) && (isAllCaps || wordCount <= 3);
