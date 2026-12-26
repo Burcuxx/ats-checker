@@ -17,7 +17,7 @@ A free tool that checks whether your CV can be read correctly by applicant track
 The analysis is made for CVs in English.
 
 ## Privacy
-Your CV is never uploaded, and the site uses no cookies or analytics. A content security policy also limits the requests of the page to its own address. See the [privacy policy](https://burcuxx.github.io/ats-checker/privacy/).
+Your CV is never uploaded. Google Analytics counts visits only for people who accept it. A content security policy also limits the requests of the page to its own address and Google Analytics. See the [privacy policy](https://burcuxx.github.io/ats-checker/privacy/).
 
 ## Structure
 - [`apps/web`](apps/web): the site, built with Next.js, React, TypeScript and Tailwind CSS and exported as static files. PDFs are read with [PDF.js](https://mozilla.github.io/pdf.js/) and DOCX files with [mammoth.js](https://github.com/mwilliamson/mammoth.js).

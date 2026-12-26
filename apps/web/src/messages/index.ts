@@ -96,12 +96,25 @@ export const messages = {
         answer:
           "Both work with most ATS. What matters is that a PDF contains real text (not a scan) and that the layout is simple and single-column.",
       },
+      cookies: {
+        question: "Do you use cookies?",
+        answer:
+          "Only if you accept them. Google Analytics then counts visits and scans, but never receives your CV or the job ad. You can change your choice any time with \"Cookie settings\" at the bottom of the page.",
+      },
     },
   },
   footer: {
     disclaimer: "Results are guidance only; every ATS works differently.",
     privacy: "Privacy policy",
     opensInNewTab: "opens in a new tab",
+    cookieSettings: "Cookie settings",
+  },
+  cookies: {
+    title: "Can we count your visit?",
+    description:
+      "With your consent, Google Analytics uses cookies to show us how the site is used. Your CV and the job ad are never sent.",
+    reject: "Reject",
+    accept: "Accept",
   },
 };
 

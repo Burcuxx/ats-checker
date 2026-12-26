@@ -1,9 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
+import { CookieConsent } from "@/components/layout/CookieConsent";
+import { PrivacyLink } from "@/components/layout/PrivacyLink";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { CONTENT_SECURITY_POLICY } from "@/lib/content-security-policy";
 import { themeScript } from "@/lib/theme";
+import { messages } from "@/messages";
 import "@/styles/global.css";
 
 export const metadata: Metadata = {
@@ -31,6 +34,8 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        {/* First in the page, so that the keyboard reaches it right away */}
+        <CookieConsent messages={messages.cookies} privacyLink={<PrivacyLink />} />
         <SiteHeader />
         {children}
         <SiteFooter />

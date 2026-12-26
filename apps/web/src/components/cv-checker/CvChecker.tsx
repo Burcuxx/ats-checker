@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Report } from "@/components/report/Report";
+import { trackScan } from "@/lib/analytics/google-analytics";
 import { analyzeCv, type AnalysisResult } from "@/lib/analyzer";
 import { cn } from "@/lib/cn";
 import { prefersReducedMotion } from "@/lib/motion";
@@ -43,7 +44,9 @@ export function CvChecker({ formMessages }: { formMessages: Messages["form"] }) 
 
   async function handleSubmit(submission: CvSubmission) {
     setState({ status: "scanning" });
-    setState(await scanCv(submission));
+    const next = await scanCv(submission);
+    setState(next);
+    if (next.status === "done") trackScan(next.result);
   }
 
   return (

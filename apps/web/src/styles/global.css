@@ -18,6 +18,13 @@
       var(--color-canvas);
   }
 
+  /* Room for the cookie question, so that it never covers the end of the page or the focused element */
+  :root:has([data-cookie-consent]) {
+    scroll-padding-bottom: 190px;
+
+    @media screen { body { padding-bottom: 190px; } }
+  }
+
   :focus-visible { outline: 2px solid var(--color-primary); outline-offset: 2px; }
 
   @media (prefers-reduced-motion: reduce) {

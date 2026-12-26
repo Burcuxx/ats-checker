@@ -1,13 +1,14 @@
 const CONTACT_URL = "https://github.com/Burcuxx/ats-checker/issues";
 const GITHUB_PRIVACY_URL =
   "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement";
+const GOOGLE_PRIVACY_URL = "https://policies.google.com/privacy";
 const MALTA_DATA_PROTECTION_URL = "https://idpc.org.mt";
 
 export const privacyPolicy = {
   meta: {
     title: "Privacy Policy | ATS Checker",
     description:
-      "How ATS Checker handles your data: your CV is read only in your browser and never uploaded. No account and no cookies.",
+      "How ATS Checker handles your data: your CV is read only in your browser and never uploaded. No account, and analytics only with your consent.",
   },
   title: "Privacy policy",
   updated: "Last updated: December 26, 2026",
@@ -17,7 +18,11 @@ export const privacyPolicy = {
       Your CV and the job ad are read <strong>only in your browser</strong>. They are never uploaded, and nobody else
       sees them.
     </>,
-    <>There is no account to create, and the site sets no cookies.</>,
+    <>There is no account to create.</>,
+    <>
+      Google Analytics counts visits <strong>only if you accept it</strong>. You can change your choice any time with
+      &quot;Cookie settings&quot; at the bottom of every page.
+    </>,
   ],
   sections: [
     {
@@ -50,19 +55,41 @@ export const privacyPolicy = {
       title: "Information stored in your browser",
       body: (
         <p>
-          If you pick a theme (system, light or dark), your browser remembers it in its local storage. It stays on your device
-          and is never sent to us. You can delete it by clearing your browser&apos;s site data.
+          Your browser remembers the theme you pick (system, light or dark) and your choice about cookies in its local
+          storage. They stay on your device and are never sent to us. You can delete them by clearing your
+          browser&apos;s site data.
         </p>
       ),
     },
     {
-      title: "Cookies and analytics",
+      title: "Google Analytics, only with your consent",
       body: (
-        <p>
-          The site sets no cookies and uses no analytics or advertising services. An earlier version used Google
-          Analytics for visitors who accepted it. If you did, its cookies may still be in your browser; you can delete
-          them by clearing your browser&apos;s site data.
-        </p>
+        <>
+          <p>
+            If you click &quot;Accept&quot;, the site loads Google Analytics 4, a service of Google Ireland Limited. If
+            you reject it or do not answer, nothing is loaded from Google and no cookies are set.
+          </p>
+          <p>
+            <strong>What is collected:</strong> the pages you open, simple actions such as scrolling, clicking a link to
+            another site or starting to fill in the form (never what you enter), your approximate location (derived from your IP
+            address, which Google Analytics does not store), your device and browser type, and the website you came from.
+            When you scan a CV, we also count the file type, whether you added a job ad and the score range, such as
+            80 to 89. Nothing from your CV or the job ad is sent.
+          </p>
+          <p>
+            <strong>Cookies:</strong> _ga tells visitors apart and _ga_9NHKMPF2E1 keeps the state of a visit. Both last
+            up to 2 years. Google Analytics deletes the data about single visits after 2 months.
+          </p>
+          <p>
+            <strong>Legal basis:</strong> your consent (Article 6(1)(a) GDPR). You can withdraw it any time with
+            &quot;Cookie settings&quot;, which also deletes these cookies.
+          </p>
+          <p>
+            <strong>Outside the EU:</strong> Google may process the data in the United States, where Google LLC is
+            certified under the EU-U.S. Data Privacy Framework. See the{" "}
+            <a href={GOOGLE_PRIVACY_URL}>Google Privacy Policy</a>.
+          </p>
+        </>
       ),
     },
     {
@@ -70,7 +97,8 @@ export const privacyPolicy = {
       body: (
         <p>
           The site is hosted on GitHub Pages (GitHub, Inc.). Like any web server, GitHub receives your IP address and
-          browser information to deliver the page and protect against abuse. This is necessary to show you the website (legitimate interest, Article 6(1)(f) GDPR). See the{" "}
+          browser information to deliver the page and protect against abuse. This is necessary to show you the website (legitimate interest, Article 6(1)(f) GDPR). See
+          the{" "}
           <a href={GITHUB_PRIVACY_URL}>GitHub Privacy Statement</a>.
         </p>
       ),
@@ -81,8 +109,8 @@ export const privacyPolicy = {
         <>
           <p>
             Under the GDPR you can ask to access, correct or delete your personal data, restrict or object to its use,
-            and receive a copy of it. We don&apos;t receive your CV and there are no accounts, so we normally hold no
-            data about you.
+            and receive a copy of it. You can also withdraw your consent. We don&apos;t receive your CV and there are no
+            accounts, so at most we hold the Google Analytics data described above.
           </p>
           <p>
             You can also complain to a data protection authority. In Malta this is the{" "}
