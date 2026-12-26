@@ -5,8 +5,8 @@ cv-onizleme/
 .DS_Store
 
 # Published images
-!apple-touch-icon.png
-!og-image.png
+!apps/web/src/app/*.png
+!apps/web/public/*.png
 
 # Dependencies and build output
 node_modules/

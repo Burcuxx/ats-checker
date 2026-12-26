@@ -1,3 +1,4 @@
+import { StructuredData } from "@/components/StructuredData";
 import { AccordionItem } from "@/components/ui/Accordion";
 import { Card } from "@/components/ui/Card";
 import type { Messages } from "@/messages";
@@ -5,20 +6,15 @@ import { HomeSection } from "./HomeSection";
 
 type FaqMessages = Messages["faq"];
 
-/** Describes the questions to search engines, built from the visible text so the two always match. */
-function faqStructuredData({ items }: FaqMessages): string {
-  const data = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: Object.values(items).map(({ question, answer }) => ({
-      "@type": "Question",
-      name: question,
-      acceptedAnswer: { "@type": "Answer", text: answer },
-    })),
-  };
-  // An escaped "<" keeps the text from closing the script tag
-  return JSON.stringify(data).replaceAll("<", "\\u003c");
-}
+/** Built from the visible text, so the two always match. */
+const faqData = ({ items }: FaqMessages) => ({
+  "@type": "FAQPage",
+  mainEntity: Object.values(items).map(({ question, answer }) => ({
+    "@type": "Question",
+    name: question,
+    acceptedAnswer: { "@type": "Answer", text: answer },
+  })),
+});
 
 export function Faq({ messages }: { messages: FaqMessages }) {
   return (
@@ -30,7 +26,7 @@ export function Faq({ messages }: { messages: FaqMessages }) {
           </AccordionItem>
         ))}
       </Card>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: faqStructuredData(messages) }} />
+      <StructuredData data={faqData(messages)} />
     </HomeSection>
   );
 }

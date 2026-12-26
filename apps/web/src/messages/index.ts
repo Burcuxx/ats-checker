@@ -11,6 +11,11 @@ export const messages = {
     theme: "Theme",
     themes: { system: "System", light: "Light", dark: "Dark" },
   },
+  notFound: {
+    title: "Page not found",
+    description: "This address doesn't exist, or the page has moved.",
+    openChecker: "Open the CV checker",
+  },
   hero: {
     eyebrow: "Free · No sign-up · Your file never leaves your device",
     titleStart: "Will your CV",
