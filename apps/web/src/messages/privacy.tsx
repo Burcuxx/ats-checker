@@ -57,7 +57,13 @@ export const privacyPolicy = {
     },
     {
       title: "Cookies and analytics",
-      body: <p>The site sets no cookies and uses no analytics or advertising services.</p>,
+      body: (
+        <p>
+          The site sets no cookies and uses no analytics or advertising services. An earlier version used Google
+          Analytics for visitors who accepted it. If you did, its cookies may still be in your browser; you can delete
+          them by clearing your browser&apos;s site data.
+        </p>
+      ),
     },
     {
       title: "Hosting and access logs",
