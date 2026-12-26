@@ -1,0 +1,27 @@
+{
+  "name": "ats-checker-mcp",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/index.ts src/download-model.ts --bundle --packages=external --platform=node --format=esm --target=node22 --outdir=dist",
+    "download-model": "npm run build && node dist/download-model.js",
+    "eval": "esbuild eval/run.ts --bundle --packages=external --platform=node --format=esm --target=node22 --outfile=dist/eval.js && node dist/eval.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-pgvector": "^0.2.0",
+    "@huggingface/transformers": "^4.3.2",
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.6.0",
+    "@types/node": "^26.6.12",
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

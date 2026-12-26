@@ -26,4 +26,18 @@ Serve the folder with any static server, then open http://localhost:8765:
 python3 -m http.server 8765
 ```
 
+## Next version
+The app is being rebuilt as an English-only product. The live site stays on `index.html` until the new version replaces it.
+
+- [`apps/web`](apps/web): the site, built with Next.js, React, TypeScript and Tailwind CSS. It is exported as static files, and CVs are still read only in the browser.
+- [`apps/mcp`](apps/mcp): an MCP server that gives AI assistants the same CV analysis and a search through CV writing guidelines. See its [README](apps/mcp/README.md).
+
+```bash
+cd apps/web
+npm install
+npm run dev    # http://localhost:3001/ats-checker/
+npm test
+```
+
+## Samples
 The `samples/` folder contains fictional CVs for testing.
