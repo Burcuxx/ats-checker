@@ -10,10 +10,12 @@ cv-onizleme/
 
 # Dependencies and build output
 node_modules/
+.models/
 dist/
 .next/
 out/
 next-env.d.ts
+AGENTS.md
 *.tsbuildinfo
 
 # Secrets and environment settings, never committed

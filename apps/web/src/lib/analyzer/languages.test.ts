@@ -1,5 +1,5 @@
 import { expect, it } from "vitest";
-import { mentionsPolishLanguage } from "./languages";
+import { detectLanguages, looksEnglish, mentionsPolishLanguage } from "./languages";
 
 it.each([
   "You speak Polish and French",
@@ -29,4 +29,18 @@ it.each([
   "I polish UI details",
 ])("does not find the Polish language in %j", (text) => {
   expect(mentionsPolishLanguage(text)).toBe(false);
+});
+
+it("detects the language of a text", () => {
+  const swedish = "Vi söker en person som är bra på att skriva och som har erfarenhet av det för vårt team.";
+  expect(detectLanguages(swedish)).toEqual({ main: "swedish", second: null });
+  expect(detectLanguages("SKILLS: UI, API")).toEqual({ main: null, second: null });
+});
+
+it.each([
+  ["Managed the office and led a team of 5", true],
+  ["SKILLS: UI, API", false],
+  ["Ich habe ein Team geleitet", false],
+])("knows whether %j is English", (text, expected) => {
+  expect(looksEnglish(text)).toBe(expected);
 });

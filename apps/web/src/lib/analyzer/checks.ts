@@ -10,11 +10,14 @@ export const MIN_READABLE_WORDS = 50;
 const REQUIRED_SECTIONS: SectionId[] = ["summary", "experience", "education", "skills"];
 
 const UNUSUAL_CHARACTERS = /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}\u{E000}-\u{F8FF}\u{FFFD}]/gu;
-const GENERIC_FILE_NAME = /^(cv|resume|özgeçmiş|ozgecmis|document|untitled|adsız|belge|scan|tarama)[\s_\-\d()]*\.\w+$/i;
+const GENERIC_FILE_NAME = /^(cv|resume|document|untitled|scan)[\s_\-\d()]*\.\w+$/i;
 const DATES = /\b((0?[1-9]|1[0-2])[./](19|20)\d{2}|(19|20)\d{2})\b/g;
-/** Percentages, money and counts of people. The Turkish nouns may carry a suffix ("200 kullanıcıya"). */
+/**
+ * Percentages, money and counts of people.
+ * (?<!\d) starts at the first digit only, otherwise a very long number would take seconds.
+ */
 const METRICS =
-  /\d+\s?%|%\s?\d+|[₺$€£]\s?\d[\d.,]*(\s?(k|m|bin|milyon|million)(?![\p{L}\p{N}]))?|\d+[.,]?\d*\s?((kişi(?!sel)|kullanıcı|müşteri)\p{L}*|(k|m|bin|milyon|million|tl|₺|\$|€|£|users|customers)(?![\p{L}\p{N}]))/giu;
+  /(?<!\d)\d+\s?%|%\s?\d+|[₺$€£]\s?\d[\d.,]*(\s?(k|m|million)(?![\p{L}\p{N}]))?|(?<!\d)\d+(?:[.,]\d*)?\s?(k|m|million|₺|\$|€|£|users|customers)(?![\p{L}\p{N}])/giu;
 
 function check<Id extends CheckId>(
   category: CheckCategory,

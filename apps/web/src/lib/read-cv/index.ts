@@ -3,7 +3,7 @@ import type { CvDocument } from "@/lib/analyzer";
 /** "readerUnavailable" means the PDF or DOCX reader failed to download, not that the file is bad. */
 export type CvReadErrorCode = "unsupportedType" | "readerUnavailable" | "unreadable";
 
-/** The UI turns the code into a message in the user's language. */
+/** The UI turns the code into a message. */
 export class CvReadError extends Error {
   constructor(
     readonly code: CvReadErrorCode,

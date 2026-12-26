@@ -8,13 +8,6 @@ describe("matchKeywords", () => {
     expect(matchKeywords(jobAd, cv)).toMatchObject({ found: [], percent: 0 });
   });
 
-  it("matches a skill with a Turkish suffix", () => {
-    expect(matchKeywords("Salesforce, Docker, React", "Salesforceu kullandım, Docker'da çalıştım").found).toEqual([
-      "Salesforce",
-      "Docker",
-    ]);
-  });
-
   it.each([
     ["microservices", "microservice architecture"],
     ["payments", "payment gateway"],
@@ -40,13 +33,9 @@ describe("matchKeywords", () => {
     expect(matchKeywords(`${skill}, Zustand, Redux`, cv).found).toEqual([]);
   });
 
-  it.each([
-    [
-      "drivers reports invoices vehicles deliveries cleaning training planning",
-      "driver, report, invoice, vehicle, delivery, cleaned, trained, planned",
-    ],
-    ["satışları planlama raporlama mağazalar için ve", "satış, planladım, raporladım, mağaza"],
-  ])("matches word forms in the non-technical ad %j", (words, cv) => {
+  it("matches every form of a word in a non-technical ad", () => {
+    const words = "drivers reports invoices vehicles deliveries cleaning training planning";
+    const cv = "driver, report, invoice, vehicle, delivery, cleaned, trained, planned";
     expect(matchKeywords(`${words}\n${words}`, cv)).toMatchObject({ missing: [], percent: 100 });
   });
 
@@ -79,6 +68,16 @@ describe("matchKeywords", () => {
     const mixedAd = `We need a developer with Docker for the team and the office in the city.\nWij zoeken een ontwikkelaar met ervaring van het vak en een team van de stad, met een plan voor de klant.`;
     expect(matchKeywords(germanAd, "React")).toMatchObject({ found: ["React"], missing: [], percent: 100 });
     expect(matchKeywords(mixedAd, "")).toMatchObject({ missing: ["Docker"], percent: 0 });
+  });
+
+  it("does not take a common word for a skill, however often the ad repeats it", () => {
+    const jobAd = "Minimum 2 years in a shop. A minimum of 3 shifts in the shop.";
+    expect(matchKeywords(jobAd, "").missing).not.toContain("minimum");
+  });
+
+  it("finds a name typed with a Turkish capital", () => {
+    const jobAd = "Our stores in Istanbul are busy. You visit the Istanbul stores.";
+    expect(matchKeywords(jobAd, "Store manager, İstanbul").found).toContain("istanbul");
   });
 
   it("has no percentage when the ad contains nothing to compare", () => {

@@ -2,18 +2,13 @@
 
 import { useState } from "react";
 import { Report } from "@/components/report/Report";
-import type { Locale, Messages } from "@/i18n";
-import { REPORT_MESSAGES } from "@/i18n/report";
 import { analyzeCv, type AnalysisResult } from "@/lib/analyzer";
 import { cn } from "@/lib/cn";
 import { prefersReducedMotion } from "@/lib/motion";
 import { CvReadError, readCvFile, readPastedCv } from "@/lib/read-cv";
+import type { Messages } from "@/messages";
+import { reportMessages } from "@/messages/report";
 import { CvForm, type CvSubmission, type ScanErrorCode } from "./CvForm";
-
-type CvCheckerProps = {
-  formMessages: Messages["form"];
-  locale: Locale;
-};
 
 /** One value, so an error and a result can never be shown at the same time. */
 type ScanState =
@@ -43,7 +38,7 @@ async function scanCv({ cv, jobAd }: CvSubmission): Promise<ScanState> {
   }
 }
 
-export function CvChecker({ formMessages, locale }: CvCheckerProps) {
+export function CvChecker({ formMessages }: { formMessages: Messages["form"] }) {
   const [state, setState] = useState<ScanState>({ status: "idle" });
 
   async function handleSubmit(submission: CvSubmission) {
@@ -64,7 +59,7 @@ export function CvChecker({ formMessages, locale }: CvCheckerProps) {
           onSubmit={handleSubmit}
         />
       </div>
-      {state.status === "done" && <Report result={state.result} messages={REPORT_MESSAGES[locale]} />}
+      {state.status === "done" && <Report result={state.result} messages={reportMessages} />}
     </>
   );
 }

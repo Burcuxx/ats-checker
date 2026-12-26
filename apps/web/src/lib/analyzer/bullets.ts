@@ -1,10 +1,10 @@
-import { ACTION_PHRASES_FOLDED, ENGLISH_VERB_FORMS, WEAK_PHRASES_FOLDED } from "./data/verbs";
+import { ENGLISH_VERB_FORMS, WEAK_PHRASES_FOLDED } from "./data/verbs";
 import type { CvLine, CvSections } from "./sections";
-import { fold, splitWords, type TextLanguage } from "./text";
+import { fold, splitWords } from "./text";
 import type { BulletIssue } from "./types";
 
 const MAX_BULLETS = 30;
-const BULLET_MARK = /^[•\-*▪●◦–·►✓➢❖■□○]\s*/;
+export const BULLET_MARK = /^[•\-*▪●◦–·►✓➢❖■□○]\s*/;
 const SENTENCE_END = /[.!?;:]$/;
 const CONTACT_INFO = /linkedin\.com|https?:|www\.|@|\.(com|net|org|de|io|tr)\b/;
 const LINKS = /\s*(https?:\/\/\S+|www\.\S+|\S*linkedin\.com\/\S*)/gi;
@@ -24,7 +24,7 @@ function markedBullets(lines: CvLine[]): FoundBullet[] {
     if (BULLET_MARK.test(line)) {
       bullets.push({ text: line.replace(BULLET_MARK, "").trim(), lineIndexes: [index] });
       isOpen = !SENTENCE_END.test(line);
-    } else if (previous && isOpen && /^[a-zçğıöşü(]/.test(line) && !CONTACT_INFO.test(line)) {
+    } else if (previous && isOpen && /^[\p{Ll}(]/u.test(line) && !CONTACT_INFO.test(line)) {
       previous.text += ` ${line}`;
       previous.lineIndexes.push(index);
       isOpen = !SENTENCE_END.test(line);
@@ -40,7 +40,7 @@ function unmarkedBullets(lines: CvLine[]): FoundBullet[] {
   const sentences: FoundBullet[] = [];
   for (const { text: line, index } of lines) {
     const previous = sentences.at(-1);
-    if (previous && !SENTENCE_END.test(previous.text) && /^[a-zçğıöşü(&]/.test(line)) {
+    if (previous && !SENTENCE_END.test(previous.text) && /^[\p{Ll}(&]/u.test(line)) {
       previous.text += ` ${line}`;
       previous.lineIndexes.push(index);
     } else {
@@ -67,17 +67,13 @@ export function extractBullets({ top, byHeading }: CvSections): FoundBullet[] {
 
 const lettersOnly = (word = "") => fold(word).replace(/[^\p{L}]/gu, "");
 
-/** The action comes last in Turkish ("geliştirdim") and first in English ("Developed"). */
-function hasAction(bullet: string, words: string[], language: TextLanguage): boolean {
-  if (language === "tr") {
-    const isPastTense = /(d[ıiuü]m|t[ıiuü]m|d[ıiuü]k|t[ıiuü]k|d[ıiuü]|t[ıiuü])$/.test(lettersOnly(words.at(-1)));
-    return isPastTense || ACTION_PHRASES_FOLDED.some((phrase) => fold(bullet).includes(phrase));
-  }
-  const first = lettersOnly(words[0]);
+/** The action comes first: "Developed". */
+function hasAction([firstWord]: string[]): boolean {
+  const first = lettersOnly(firstWord);
   return ENGLISH_VERB_FORMS.has(first) || /ed$/.test(first);
 }
 
-export function judgeBullet(bullet: string, language: TextLanguage): BulletIssue[] {
+export function judgeBullet(bullet: string): BulletIssue[] {
   const words = splitWords(bullet);
   const folded = fold(bullet);
   const issues: BulletIssue[] = [];
@@ -85,7 +81,7 @@ export function judgeBullet(bullet: string, language: TextLanguage): BulletIssue
   if (!/\d/.test(bullet)) issues.push("noNumber");
 
   if (WEAK_PHRASES_FOLDED.some((phrase) => folded.includes(phrase))) issues.push("weak");
-  else if (!hasAction(bullet, words, language)) issues.push("noVerb");
+  else if (!hasAction(words)) issues.push("noVerb");
 
   if (words.length > 40) issues.push("long");
   else if (words.length < 6) issues.push("short");

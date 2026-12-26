@@ -5,22 +5,22 @@ import type { DegreeLevel } from "./types";
  * Only degree phrases count: "Master.dev", "Scrum Master" and "mastering" are not degrees.
  */
 const DEGREES: { level: DegreeLevel; pattern: RegExp }[] = [
-  { level: 3, pattern: /(\bdoktora|\bph\.?\s?d\b|\bdoctorate\b|\bdoctoral\b)/ },
+  { level: 3, pattern: /(\bph\.?\s?d\b|\bdoctorate\b|\bdoctoral\b)/ },
   {
     level: 2,
     pattern:
-      /(y[uü]ksek lisans|(?<!scrum )\bmaster'?s?\s+(degree|of|in)\b|\bm\.?sc\b|\bm\.?eng\b|\bmba\b|\bm\.a\.|(?<!scrum )\bmaster'?s\b(?!\.))/,
+      /((?<!scrum )\bmaster'?s?\s+(degree|of|in)\b|\bm\.?sc\b|\bm\.?eng\b|\bmba\b|\bm\.a\.|(?<!scrum )\bmaster'?s\b(?!\.))/,
   },
   {
     level: 1,
     pattern:
-      /((?<!y[uü]ksek )(?<!ön )\blisans\b|\bbachelor|\bb\.?sc\b|\bb\.?eng\b|\bb\.a\.|\bba\s+(degree|in|\()|\bundergraduate degree\b)/,
+      /(\bbachelor|\bb\.?sc\b|\bb\.?eng\b|\bb\.a\.|\bba\s+(degree|in|\()|\bundergraduate degree\b)/,
   },
-  { level: 0.5, pattern: /((^|[^\p{L}])ön ?lisans|\bonlisans|\bassociate'?s? degree|\bassociate of)/u },
+  { level: 0.5, pattern: /\bassociate('?s? degree| of)/ },
 ];
 
 /** Phrases without a level ("university graduate") count as a bachelor's degree. */
-const GENERIC_DEGREE = /(üniversite|university|\bdegree\b|mezun|mühendisliği|fakültesi)/;
+const GENERIC_DEGREE = /university|\bdegree\b/;
 
 /** The degrees mentioned in a text, highest first. */
 function mentionedDegrees(foldedText: string): DegreeLevel[] {

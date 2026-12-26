@@ -1,33 +1,33 @@
 import { fold } from "./text";
 
-/** The names of each month in English, Turkish and other common European languages. */
+/** The names of each month in English and other common European languages. */
 const MONTH_NAMES = [
-  "january ocak januar januari janvier janeiro enero gennaio",
-  "february şubat februar februari février fevereiro febrero febbraio",
-  "march mart märz maart mars marts março marzo",
-  "april nisan avril abril aprile",
-  "may mayıs mai mei maj maio mayo maggio",
-  "june haziran juni juin junho junio giugno",
-  "july temmuz juli juillet julho julio luglio",
-  "august ağustos augustus augusti août agosto",
-  "september eylül septembre setembro septiembre settembre",
-  "october ekim oktober octobre outubro octubre ottobre",
-  "november kasım novembre novembro noviembre",
-  "december aralık dezember desember décembre dezembro diciembre dicembre",
+  "january januar januari janvier janeiro enero gennaio",
+  "february februar februari février fevereiro febrero febbraio",
+  "march märz maart mars marts março marzo",
+  "april avril abril aprile",
+  "may mai mei maj maio mayo maggio",
+  "june juni juin junho junio giugno",
+  "july juli juillet julho julio luglio",
+  "august augustus augusti août agosto",
+  "september septembre setembro septiembre settembre",
+  "october oktober octobre outubro octubre ottobre",
+  "november novembre novembro noviembre",
+  "december dezember desember décembre dezembro diciembre dicembre",
 ].map((names) => names.split(" ").map(withoutAccents));
 
 const MONTH_AND_YEAR = "(?:(\\d{1,2})[./]|(\\p{L}{3,10})\\.?\\s+)?((?:19|20)\\d{2})";
-const ONGOING = "present|current|now|günümüz|halen|devam|hâlâ|şu an|today";
+const ONGOING = "present|current|now|today";
 const DATE_RANGE = new RegExp(`${MONTH_AND_YEAR}\\s*(?:[–—-]|to)\\s*(?:${MONTH_AND_YEAR}|(${ONGOING}))`, "giu");
 
 const MAX_JOB_MONTHS = 600;
 
-/** "Şubat" and "Subat" should both work. */
+/** "Février" and "Fevrier" should both work. */
 function withoutAccents(text: string): string {
   return fold(text).normalize("NFD").replace(/\p{M}/gu, "");
 }
 
-/** Accepts full names and abbreviations of at least 3 letters: "September", "Sept", "Eyl". */
+/** Accepts full names and abbreviations of at least 3 letters: "September", "Sept", "Sep". */
 function monthOf(name: string | undefined): number | null {
   if (!name) return null;
   const abbreviation = withoutAccents(name);

@@ -50,20 +50,22 @@ const MISSING_REQUIREMENT =
 
 const plural = (count: number, one: string, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
 
-
 const experienceShown = (found: number) =>
-  `Your CV dates show about ${formatDecimal(found, "en")} ${found === 1 ? "year" : "years"}.`;
+  `Your CV dates show about ${formatDecimal(found)} ${found === 1 ? "year" : "years"}.`;
 
 const adLanguageMissing = (language: string) =>
   `Because the ad is written in ${language}, the company most likely expects you to speak it, but ${language} wasn't found in your CV. If you speak it, add it to your Languages section with your level.`;
 
-export const en: ReportMessages = {
+export const reportMessages: ReportMessages = {
   title: "ATS report",
   subtitle: "Add a job ad to see how well you fit a specific role.",
   titleWithJobAd: "Match report",
   subtitleWithJobAd: "How readable your CV is for hiring software, and how closely it fits this job.",
 
-  scannedOn: (date) => `Scanned on ${formatDate(date, "en")}`,
+  scannedOn: (date) => `Scanned on ${formatDate(date)}`,
+
+  notEnglish:
+    "This CV doesn't seem to be in English. The checks are made for English CVs, so the score and the suggestions may be wrong. Try an English version of your CV.",
 
   scoreLabel: "ATS score",
   levels: { ok: "ATS friendly", warn: "Needs work", bad: "At risk" },
@@ -178,8 +180,8 @@ export const en: ReportMessages = {
       title: "File size",
       detail:
         status === "pass"
-          ? `${formatFileSize(params.megabytes, "en")}, fine.`
-          : `${formatFileSize(params.megabytes, "en")}. Some systems reject files over 2 MB; remove or compress images.`,
+          ? `${formatFileSize(params.megabytes)}, fine.`
+          : `${formatFileSize(params.megabytes)}. Some systems reject files over 2 MB; remove or compress images.`,
     }),
     contact: ({ status, params }) => ({
       title: "Contact details",
@@ -279,7 +281,7 @@ export const en: ReportMessages = {
   jobMatch: {
     title: "Job match",
     noJobAd: "Paste a job ad above to compare skills and requirements.",
-    percent: (value) => formatPercent(value, "en"),
+    percent: (value) => formatPercent(value),
     keywordsTitle: "Keyword match",
     keywordsHint: "How many of the recognised skills in the ad also appear in your CV.",
     noKeywords: "No skills to compare were found in this ad, so your score is based on your CV alone. Try pasting the full ad text.",
@@ -354,7 +356,7 @@ export const en: ReportMessages = {
       },
       noVerb: {
         name: "Unclear action",
-        tip: 'Start with the action verb: "Led…", not "Successfully led…". If your CV is in Turkish, end with it: "…geliştirdim".',
+        tip: 'Start with the action verb: "Led…", not "Successfully led…".',
       },
       long: { name: "Too long", tip: "Focus on one achievement and cut it to 1–2 lines." },
       short: { name: "Too short", tip: "Add what you did, how you did it and the outcome." },
@@ -380,6 +382,6 @@ export const en: ReportMessages = {
     title: "Keep your report",
     hint: "The report is gone once you close this page. In the print window, choose to save it as a PDF, then compare it with a new report after improving your CV.",
     button: "Save as PDF",
-    fileName: (date, cvName) => reportFileName("ATS report", formatDate(date, "en"), cvName),
+    fileName: (date, cvName) => reportFileName("ATS report", formatDate(date), cvName),
   },
 };

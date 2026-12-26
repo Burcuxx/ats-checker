@@ -1,8 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { analyzeCv, type Check, type CvDocument, type MissingRequirement, type Requirement } from "@/lib/analyzer";
-import { LOCALES } from "..";
 import { formatFileSize, formatPercent } from "./format";
-import { describeCheck, describeFix, describeRequirement, REPORT_MESSAGES } from ".";
+import { describeCheck, describeFix, describeRequirement, reportMessages } from ".";
 
 const bullets = (line: string) => `Experience\n${`- ${line}\n`.repeat(4)}`;
 const file = { name: "cv.pdf", size: 3_000_000, extension: "pdf" };
@@ -37,13 +36,11 @@ const REQUIREMENTS: Requirement[] = [
   { id: "adPartLanguage", status: "unknown", adLanguage: "german" },
 ];
 
-describe.each(LOCALES)("report messages: %s", (locale) => {
-  const messages = REPORT_MESSAGES[locale];
-
+describe("report messages", () => {
   it("describes every check without gaps", () => {
-    expect(new Set(CHECKS.map(({ id }) => id)).size).toBe(Object.keys(messages.checks).length);
+    expect(new Set(CHECKS.map(({ id }) => id)).size).toBe(Object.keys(reportMessages.checks).length);
     for (const check of CHECKS) {
-      const { title, detail } = describeCheck(messages, check);
+      const { title, detail } = describeCheck(reportMessages, check);
       expect(title).not.toBe("");
       expect(`${title} ${detail}`).not.toMatch(/undefined|null|NaN|\[object|: \./);
     }
@@ -51,15 +48,15 @@ describe.each(LOCALES)("report messages: %s", (locale) => {
 
   it("describes every missing requirement without gaps", () => {
     for (const requirement of MISSING) {
-      const { title, detail } = describeFix(messages, { type: "requirement", requirement });
+      const { title, detail } = describeFix(reportMessages, { type: "requirement", requirement });
       expect(`${title} ${detail}`).not.toMatch(/undefined|null|NaN|\[object/);
     }
   });
 
   it("describes every requirement differently for each status", () => {
-    expect(new Set(REQUIREMENTS.map(({ id }) => id)).size).toBe(Object.keys(messages.jobMatch.requirements).length);
+    expect(new Set(REQUIREMENTS.map(({ id }) => id)).size).toBe(Object.keys(reportMessages.jobMatch.requirements).length);
     const texts = REQUIREMENTS.map((requirement) => {
-      const { title, detail } = describeRequirement(messages.jobMatch, requirement);
+      const { title, detail } = describeRequirement(reportMessages.jobMatch, requirement);
       return `${title} ${detail}`;
     });
     expect(new Set(texts).size).toBe(REQUIREMENTS.length);
@@ -68,54 +65,51 @@ describe.each(LOCALES)("report messages: %s", (locale) => {
 });
 
 it("counts bullets in the singular and leaves out a zero", () => {
-  const { summary } = REPORT_MESSAGES.en.bullets;
+  const { summary } = reportMessages.bullets;
   expect(summary(1, 1)).toBe("1 bullet reviewed, 1 could be stronger.");
   expect(summary(4, 0)).toBe("4 bullets reviewed.");
 });
 
 it("does not mention a file when the text was pasted", () => {
-  const titleOf = (document: CvDocument) => describeCheck(REPORT_MESSAGES.en, analyzeCv(document).checks[0]).title;
+  const titleOf = (document: CvDocument) => describeCheck(reportMessages, analyzeCv(document).checks[0]).title;
   expect(titleOf({ text: "Too short", file: null })).toBe("Text is too short");
   expect(titleOf({ text: "Too short", file })).toBe("Text can't be read");
 });
 
-it("uses the singular for one in English", () => {
+it("uses the singular for one", () => {
   const years: MissingRequirement = { id: "years", status: "miss", needed: 2, found: 1 };
-  expect(describeFix(REPORT_MESSAGES.en, { type: "requirement", requirement: years }).detail).toContain("about 1 year.");
+  expect(describeFix(reportMessages, { type: "requirement", requirement: years }).detail).toContain("about 1 year.");
 });
 
-it("writes numbers the way each language does", () => {
+it("shows half years", () => {
   const years: MissingRequirement = { id: "years", status: "miss", needed: 5, found: 2.5 };
-  expect(describeFix(REPORT_MESSAGES.en, { type: "requirement", requirement: years }).detail).toContain("2.5 years");
-  expect(describeFix(REPORT_MESSAGES.tr, { type: "requirement", requirement: years }).detail).toContain("2,5 yıl");
+  expect(describeFix(reportMessages, { type: "requirement", requirement: years }).detail).toContain("2.5 years");
 });
 
-it("writes percentages the way each language does", () => {
-  expect(formatPercent(64, "en")).toBe("64%");
-  expect(formatPercent(64, "tr")).toBe("%64");
+it("writes percentages", () => {
+  expect(formatPercent(64)).toBe("64%");
 });
 
-it("writes the scan date the way each language does", () => {
+it("writes the scan date", () => {
   const date = new Date(2026, 11, 23);
-  expect(REPORT_MESSAGES.en.scannedOn(date)).toBe("Scanned on December 23, 2026");
-  expect(REPORT_MESSAGES.tr.scannedOn(date)).toBe("23 Aralık 2026 tarihinde tarandı");
+  expect(reportMessages.scannedOn(date)).toBe("Scanned on December 23, 2026");
 });
 
 it("names the saved report after the CV and the date", () => {
   const date = new Date(2026, 11, 23);
-  expect(REPORT_MESSAGES.en.save.fileName(date, "Ada.Lovelace_CV.pdf")).toBe("Ada.Lovelace_CV - ATS report December 23, 2026");
-  expect(REPORT_MESSAGES.tr.save.fileName(date)).toBe("ATS raporu 23 Aralık 2026");
+  expect(reportMessages.save.fileName(date, "Ada.Lovelace_CV.pdf")).toBe("Ada.Lovelace_CV - ATS report December 23, 2026");
+  expect(reportMessages.save.fileName(date)).toBe("ATS report December 23, 2026");
 });
 
 it("shortens a long list of missing skills", () => {
   const keywords = { found: ["Go"], missing: ["A", "B", "C", "D", "E", "F", "G"], other: [], percent: 13 };
-  const { detail } = describeFix(REPORT_MESSAGES.en, { type: "keywords", keywords });
+  const { detail } = describeFix(reportMessages, { type: "keywords", keywords });
   expect(detail).toBe("7 of 8 skills in the ad aren't in your CV: A, B, C, D, E +2. Add the ones you have.");
 });
 
 it("shows small files in KB and large ones in MB", () => {
-  expect(formatFileSize(0.0001, "en")).toBe("1 KB");
-  expect(formatFileSize(0.5, "en")).toBe("512 KB");
-  expect(formatFileSize(0.9999, "en")).toBe("1 MB");
-  expect(formatFileSize(2.04, "tr")).toBe("2,04 MB");
+  expect(formatFileSize(0.0001)).toBe("1 KB");
+  expect(formatFileSize(0.5)).toBe("512 KB");
+  expect(formatFileSize(0.9999)).toBe("1 MB");
+  expect(formatFileSize(2.04)).toBe("2.04 MB");
 });

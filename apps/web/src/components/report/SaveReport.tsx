@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/Button";
 import { Card } from "@/components/ui/Card";
-import type { ReportMessages } from "@/i18n/report";
+import type { ReportMessages } from "@/messages/report";
 
 /** Opens the print dialog. Browsers suggest the page title as the name of the PDF, so it changes for that moment. */
 function printAs(name: string) {

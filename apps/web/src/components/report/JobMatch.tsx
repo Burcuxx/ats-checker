@@ -4,7 +4,7 @@ import { Card } from "@/components/ui/Card";
 import { CheckIcon } from "@/components/ui/icons";
 import { MeterBar } from "@/components/ui/Meter";
 import { Notice } from "@/components/ui/Notice";
-import { describeRequirement, type ReportMessages } from "@/i18n/report";
+import { describeRequirement, type ReportMessages } from "@/messages/report";
 import type { AnalysisResult, KeywordMatch, Requirement } from "@/lib/analyzer";
 import { KeywordList } from "./KeywordList";
 import { PrintTitle } from "./PrintTitle";

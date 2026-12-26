@@ -13,7 +13,7 @@ it.each([
   "555-123-4567",
   "+90\u00a0555\u00a0123\u00a045\u00a067",
 ])("finds the phone number %s", (phone) => {
-  expect(found(`İstanbul | ${phone} | ada@example.com`, findPhones).join()).toContain(phone.replace(/^\(/, ""));
+  expect(found(`London | ${phone} | ada@example.com`, findPhones).join()).toContain(phone.replace(/^\(/, ""));
 });
 
 it.each([
@@ -22,11 +22,11 @@ it.each([
   "06.2019 - 02.2021",
   "15.06.2019 - 01.02.2021",
   "2019-03 - 2021-05",
-  "06.2019 - 02.2021 (2 yıl)",
-  "Doğum tarihi: 15.06.1990",
+  "06.2019 - 02.2021 (2 years)",
+  "Date of birth: 15.06.1990",
   "2015 - 2019 (3.45/4.00)",
   "09.2015 – 06.2019 3.45/4.00",
-  "06.2019 - 02.2021 120 kişi",
+  "06.2019 - 02.2021 120 people",
   "2021\n- 200 users",
 ])("does not take the date %j for a phone number", (text) => {
   expect(found(text, findPhones)).toEqual([]);

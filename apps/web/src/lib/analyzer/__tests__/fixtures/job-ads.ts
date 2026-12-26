@@ -7,10 +7,6 @@ You have a Bachelor's or Master's degree in Computer Science.
 You will build design systems in Storybook and work with REST APIs, GraphQL and CI/CD.
 Fluent English is required and German is a plus. Knowledge of Storyblok and SAP Commerce is nice to have.
 A driving licence is required for client visits.`,
-  turkishTech: `Yazılım Geliştirici arıyoruz.
-En az 3 yıl deneyimli, üniversitelerin Bilgisayar Mühendisliği bölümünden mezun.
-JavaScript, Node.js, PostgreSQL ve Docker konusunda bilgili, iyi derecede İngilizce bilen.
-Tercihen Yüksek Lisans mezunu ve B sınıfı ehliyet sahibi olan adaylar ile çalışmak için bir ekip kuruyoruz.`,
   german: `Wir suchen einen Entwickler für unser Team in Berlin.
 Du arbeitest mit React und TypeScript und bist für die Entwicklung der Anwendung zuständig.
 Wir bieten ein gutes Team und eine moderne Arbeitsumgebung mit den besten Werkzeugen.
