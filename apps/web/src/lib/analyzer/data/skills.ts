@@ -7,7 +7,11 @@ export type Skill = {
   spellings: string[];
   /** Other forms that count in the CV only; in an ad they are too vague ("an accessible office"). */
   cvForms?: string[];
+  /** Counts only in an ad that also has one of these, because the name has other meanings ("RAG status"). */
+  onlyWith?: string[];
 };
+
+const AI_CONTEXT = ["ai", "artificial intelligence", "genai", "llm", "llms", "language models", "machine learning"];
 
 // A plain string is a skill whose only spelling is its name.
 const SKILL_LIST: (string | Skill)[] = [
@@ -96,7 +100,34 @@ const SKILL_LIST: (string | Skill)[] = [
   { name: "LLM", spellings: ["llm", "llms", "large language models"] },
   { name: "AI", spellings: ["ai", "artificial intelligence"] },
   { name: "Copilot", spellings: ["copilot", "github copilot"] },
-  "Cursor", "ChatGPT", "Claude", "GDPR", "OWASP",
+  "Cursor", "ChatGPT", "Claude", "OpenAI", "LangChain", "LangGraph", "LlamaIndex",
+  // Their names leave out "AI", because a longer name hides the shorter one ("React Native" and "React")
+  { name: "GenAI", spellings: ["genai", "gen ai", "generative ai"] },
+  { name: "Agentic systems", spellings: ["agentic", "ai agents", "ai agent"] },
+  {
+    name: "RAG",
+    spellings: ["rag", "retrieval-augmented generation", "retrieval augmented generation"],
+    onlyWith: AI_CONTEXT,
+  },
+  { name: "MCP", spellings: ["mcp", "model context protocol"], onlyWith: AI_CONTEXT },
+  {
+    name: "Vector database",
+    spellings: ["vector database", "vector databases", "vector db", "vector store", "vector stores"],
+    cvForms: ["pgvector", "pinecone", "weaviate", "qdrant"],
+  },
+  { name: "Hugging Face", spellings: ["hugging face", "huggingface"] },
+  { name: "Embeddings", spellings: ["embeddings", "embedding models", "embedding model"] },
+  "Prompt engineering",
+  {
+    name: "Fine-tuning",
+    spellings: ["fine-tuning", "fine tuning", "fine-tune"],
+    cvForms: ["fine-tuned"],
+    onlyWith: AI_CONTEXT,
+  },
+  "Deep learning", "PyTorch", "TensorFlow", "MLOps",
+  { name: "scikit-learn", spellings: ["scikit-learn", "sklearn"] },
+  { name: "NLP", spellings: ["nlp", "natural language processing"] },
+  "GDPR", "OWASP",
   { name: "Payments", spellings: ["payments", "payment integration"] },
   "Stripe", "iGaming",
   { name: "E-commerce", spellings: ["e-commerce", "ecommerce"] },
@@ -109,6 +140,6 @@ const SKILL_LIST: (string | Skill)[] = [
 
 /** Skills that count as keywords even when mentioned once, longest names first. */
 export const SKILLS: Required<Skill>[] = SKILL_LIST.map((entry) => {
-  const { name, spellings, cvForms = [] } = typeof entry === "string" ? { name: entry, spellings: [entry] } : entry;
-  return { name, spellings: foldAll(spellings), cvForms: foldAll(cvForms) };
+  const { name, spellings, cvForms = [], onlyWith = [] } = typeof entry === "string" ? { name: entry, spellings: [entry] } : entry;
+  return { name, spellings: foldAll(spellings), cvForms: foldAll(cvForms), onlyWith: foldAll(onlyWith) };
 }).sort((a, b) => b.name.length - a.name.length);

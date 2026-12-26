@@ -50,8 +50,9 @@ function wordForms(foldedCv: string, foldedWord: string): string[] {
 function knownSkills(foldedAd: string): Term[] {
   const terms: Term[] = [];
   for (const skill of SKILLS) {
-    const { name, spellings } = skill;
+    const { name, spellings, onlyWith } = skill;
     if (!spellings.some((spelling) => hasTerm(foldedAd, spelling))) continue;
+    if (onlyWith.length && !onlyWith.some((term) => hasTerm(foldedAd, term))) continue;
     // "react native" already covers "react", but "github actions" does not cover "git"
     if (terms.some((term) => hasTerm(fold(term.name), fold(name)))) continue;
 

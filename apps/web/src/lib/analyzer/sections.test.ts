@@ -12,6 +12,8 @@ describe("headingOf", () => {
     ["Project Management", "other"],
     ["Leadership Experience", "experience"],
     ["Developer Experience", "experience"],
+    ["Contact", "contact"],
+    ["CONTACT DETAILS:", "contact"],
   ])("recognises %s as a heading", (line, section) => {
     expect(headingOf(line)).toBe(section);
   });
@@ -24,7 +26,9 @@ describe("headingOf", () => {
     "Project Lead",
     "Project Accountant",
     "Project Associate",
-  ])("does not mistake the job title %s for a heading", (line) => {
+    "Contact Tracing",
+    "Point of Contact",
+  ])("does not mistake %s for a heading", (line) => {
     expect(headingOf(line)).toBeNull();
   });
 });
@@ -35,4 +39,10 @@ it("keeps the bullets under a job title in the experience section", () => {
     { text: "Project Manager", index: 1 },
     { text: "• Led 4 projects", index: 2 },
   ]);
+});
+
+it("does not start a new section at the contact details", () => {
+  const { top, byHeading } = splitSections("Contact\nada@example.com\nExperience\n• Led 4 projects\nContact\n• Hired 3 people");
+  expect(top.map(({ text }) => text)).toEqual(["ada@example.com"]);
+  expect(byHeading.experience?.map(({ text }) => text)).toEqual(["• Led 4 projects", "• Hired 3 people"]);
 });

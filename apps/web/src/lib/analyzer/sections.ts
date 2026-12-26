@@ -1,8 +1,9 @@
 import { fold, foldAll } from "./text";
 import type { SectionId } from "./types";
 
-type HeadingId = SectionId | "other";
+type HeadingId = SectionId | "contact" | "other";
 
+/** The keys are parts of regular expressions and match at the start of a word. */
 const HEADINGS: { id: HeadingId; keys: string[] }[] = [
   { id: "summary", keys: ["summary", "profile", "objective", "about me", "about"] },
   {
@@ -11,6 +12,8 @@ const HEADINGS: { id: HeadingId; keys: string[] }[] = [
   },
   { id: "education", keys: ["education"] },
   { id: "skills", keys: ["skills", "competencies", "expertise", "tech stack", "technologies"] },
+  // Only the whole line, because "Contact Tracing" and "Point of Contact" are not headings
+  { id: "contact", keys: ["^contact( me| info| information| details)?$"] },
   {
     id: "other",
     keys: [
@@ -68,7 +71,7 @@ export type CvSections = {
   /** Every line except headings. */
   all: CvLine[];
   /** Only the sections whose heading appears in the CV. */
-  byHeading: Partial<Record<HeadingId, CvLine[]>>;
+  byHeading: Partial<Record<Exclude<HeadingId, "contact">, CvLine[]>>;
 };
 
 export function splitSections(text: string): CvSections {
@@ -80,6 +83,8 @@ export function splitSections(text: string): CvSections {
     if (!line.text) return;
 
     const heading = headingOf(line.text);
+    // Contact details start no section: they can open the CV or, in a sidebar, interrupt another section
+    if (heading === "contact") return;
     if (heading) {
       current = sections.byHeading[heading] ??= [];
       return;

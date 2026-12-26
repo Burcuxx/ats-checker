@@ -33,6 +33,29 @@ describe("matchKeywords", () => {
     expect(matchKeywords(`${skill}, Zustand, Redux`, cv).found).toEqual([]);
   });
 
+  it("knows the terms of an ad for an AI engineer", () => {
+    const jobAd =
+      "Build AI agents with LangChain or LangGraph. Experience with RAG, vector stores, MCP and prompt engineering.";
+    const cv = "AI engineer. Built an MCP server with retrieval-augmented generation on pgvector";
+    const { found, missing } = matchKeywords(jobAd, cv);
+    expect(found.sort()).toEqual(["AI", "MCP", "RAG", "Vector database"]);
+    expect(missing.sort()).toEqual(["Agentic systems", "LangChain", "LangGraph", "Prompt engineering"]);
+  });
+
+  it.each(["Report the RAG status weekly", "MCP or MCSA certification", "Fine-tuning campaigns"])(
+    "does not take %j for an AI skill",
+    (requirement) => {
+      const skills = "Excel, Jira, Scrum";
+      expect(matchKeywords(`${requirement}. ${skills}`, skills)).toMatchObject({ missing: [], percent: 100 });
+    },
+  );
+
+  it("still counts AI in an ad that also asks for generative AI", () => {
+    const { found, missing } = matchKeywords("We use AI and generative AI tools with React and Git.", "AI, React, Git");
+    expect(found.sort()).toEqual(["AI", "Git", "React"]);
+    expect(missing).toEqual(["GenAI"]);
+  });
+
   it("matches every form of a word in a non-technical ad", () => {
     const words = "drivers reports invoices vehicles deliveries cleaning training planning";
     const cv = "driver, report, invoice, vehicle, delivery, cleaned, trained, planned";
