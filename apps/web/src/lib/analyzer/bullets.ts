@@ -4,7 +4,7 @@ import { fold, splitWords } from "./text";
 import type { BulletIssue } from "./types";
 
 const MAX_BULLETS = 30;
-export const BULLET_MARK = /^[•\-*▪●◦–·►✓➢❖■□○]\s*/;
+const BULLET_MARK = /^[•\-*▪●◦–·►✓➢❖■□○]\s*/;
 const SENTENCE_END = /[.!?;:]$/;
 const CONTACT_INFO = /linkedin\.com|https?:|www\.|@|\.(com|net|org|de|io|tr)\b/;
 const LINKS = /\s*(https?:\/\/\S+|www\.\S+|\S*linkedin\.com\/\S*)/gi;

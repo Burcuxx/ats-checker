@@ -2,6 +2,7 @@ import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitest/config";
 
 export default defineConfig({
+  test: { include: ["src/**/*.test.ts"] }, // The files in e2e/ run in a browser, with Playwright
   resolve: {
     alias: {
       "@": fileURLToPath(new URL("./src", import.meta.url)),

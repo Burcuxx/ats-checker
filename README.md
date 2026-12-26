@@ -29,6 +29,7 @@ cd apps/web
 npm install
 npm run dev    # http://localhost:3001/ats-checker/
 npm test
+npm run build && npm run e2e    # browser tests, need Chrome
 ```
 
 Every push to `main` tests the site and publishes it to GitHub Pages.
