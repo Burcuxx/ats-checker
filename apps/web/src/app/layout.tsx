@@ -5,11 +5,14 @@ import { PrivacyLink } from "@/components/layout/PrivacyLink";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
 import { CONTENT_SECURITY_POLICY } from "@/lib/content-security-policy";
+import { IS_INDEXED } from "@/lib/site";
 import { themeScript } from "@/lib/theme";
 import { messages } from "@/messages";
 import "@/styles/global.css";
 
 export const metadata: Metadata = {
+  // Not blocked in robots.txt: a search engine has to open a page to see that it must not show it
+  robots: IS_INDEXED ? undefined : { index: false, follow: false },
   // Proves to Google Search Console that the site is ours
   verification: { google: "uUaS4BZwlAY_aWEUckw8NcOovejV74Kpla5rJY9CVew" },
 };
