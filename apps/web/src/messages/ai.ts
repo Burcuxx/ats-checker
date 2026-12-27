@@ -17,6 +17,8 @@ export const aiMessages = {
     busy: "The AI service is busy. Try again in a minute.",
     declined: "The AI service could not work with this text. Check the job ad and try again.",
     failed: "Something went wrong. Try again.",
+    visitorLimit: "You have used the AI tools as often as one person can in a day. Try again tomorrow.",
+    dailyLimit: "The free AI tools are used up for today. Try again tomorrow.",
     offline: "No connection to the server. Check your internet connection and try again.",
   } satisfies Record<AiErrorCode | "offline", string>,
 

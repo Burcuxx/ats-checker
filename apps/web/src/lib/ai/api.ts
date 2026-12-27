@@ -29,6 +29,6 @@ export type LetterResponse = {
   notInCv: string[];
 };
 
-/** `notConfigured` means that the server has no valid Anthropic credentials. */
-export const AI_ERROR_CODES = ["tooLong", "notConfigured", "busy", "declined", "failed"] as const;
+/** `notConfigured` means that the server has no valid Anthropic credentials. The limits are those of one day. */
+export const AI_ERROR_CODES = ["tooLong", "notConfigured", "busy", "declined", "failed", "visitorLimit", "dailyLimit"] as const;
 export type AiErrorCode = (typeof AI_ERROR_CODES)[number];

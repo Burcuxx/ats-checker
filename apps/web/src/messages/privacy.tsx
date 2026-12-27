@@ -24,6 +24,11 @@ const aiTools = {
         the <a href={ANTHROPIC_PRIVACY_URL}>Anthropic privacy center</a>.
       </p>
       <p>
+        So that nobody can use up the free AI tools, our server counts requests by IP address. It keeps the addresses in
+        its memory only, and clears them with the first request of the next day. The legal basis is our legitimate
+        interest in keeping the tools free (Article 6(1)(f) GDPR).
+      </p>
+      <p>
         <strong>Legal basis:</strong> your consent (Article 6(1)(a) GDPR), which counts until you close or reload the
         page. Anthropic may process the text in the United States.
       </p>

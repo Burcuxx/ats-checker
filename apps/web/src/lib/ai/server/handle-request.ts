@@ -4,9 +4,28 @@ import { AiError, createAsk } from "./claude";
 import type { Tools } from "./draft-graph";
 import { embedLocally } from "./embedder";
 import { createSearch, type Search } from "./search";
+import { createUsageLimit, visitorOf } from "./usage-limit";
 import { readWritingGuide } from "./writing-guide";
 
-const STATUS: Record<AiErrorCode, number> = { tooLong: 400, notConfigured: 503, busy: 503, declined: 422, failed: 500 };
+const STATUS: Record<AiErrorCode, number> = {
+  tooLong: 400,
+  notConfigured: 503,
+  busy: 503,
+  declined: 422,
+  failed: 500,
+  visitorLimit: 429,
+  dailyLimit: 429,
+};
+
+/** Enough for suggestions and a letter for three jobs. */
+const REQUESTS_PER_VISITOR = 6;
+/** An estimate: at about half a cent for a request, this stays near 5 dollars a month. */
+const REQUESTS_PER_DAY = 30;
+
+const countRequest = createUsageLimit({
+  perVisitor: REQUESTS_PER_VISITOR,
+  total: Number(process.env.AI_DAILY_LIMIT || REQUESTS_PER_DAY),
+});
 
 const errorResponse = (code: AiErrorCode, status = STATUS[code]) => Response.json({ error: code }, { status });
 
@@ -26,6 +45,12 @@ export async function handleAiRequest<Input, Output>(
   if (!input.success) {
     const isTooLong = input.error.issues.some(({ code }) => code === "too_big");
     return errorResponse(isTooLong ? "tooLong" : "failed", 400);
+  }
+
+  const limit = countRequest(visitorOf(request));
+  if (limit) {
+    console.info(`[ai] ${name}: ${limit}`);
+    return errorResponse(limit);
   }
 
   const { ask, usage } = createAsk(request.signal);
