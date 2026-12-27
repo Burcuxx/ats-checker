@@ -5,7 +5,7 @@ type AccordionItemProps = { title: string; children: ReactNode };
 /** Expandable row based on the native <details> element, so it needs no JavaScript. */
 export function AccordionItem({ title, children }: AccordionItemProps) {
   return (
-    <details className="group border-t border-line py-4 first:border-t-0 first:pt-0 last:pb-0">
+    <details className="group smooth-details border-t border-line py-4 first:border-t-0 first:pt-0 last:pb-0">
       <summary className="touch-target flex cursor-pointer list-none justify-between gap-3 font-semibold [&::-webkit-details-marker]:hidden">
         {title}
         <span
@@ -15,7 +15,10 @@ export function AccordionItem({ title, children }: AccordionItemProps) {
           +
         </span>
       </summary>
-      <div className="mt-2.5 text-sm text-muted">{children}</div>
+      {/* The space above is padding inside the clipped box, so that it opens and closes with the text */}
+      <div className="min-h-0 overflow-hidden">
+        <div className="pt-2.5 text-sm text-muted">{children}</div>
+      </div>
     </details>
   );
 }

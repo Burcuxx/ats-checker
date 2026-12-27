@@ -113,7 +113,7 @@ export function Tabs<T extends string>({ label, tabs, value, onChange }: TabsPro
           aria-labelledby={`${id}-tab-${tab.value}`}
           tabIndex={0}
           hidden={tab.value !== value}
-          className="mt-5 rounded-card print:mt-8"
+          className="mt-5 rounded-card transition-opacity duration-250 ease-out-soft starting:opacity-0 print:mt-8"
         >
           {tab.content}
         </div>

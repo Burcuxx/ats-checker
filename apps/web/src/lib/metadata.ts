@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-
-export const SITE_URL = "https://burcuxx.github.io/ats-checker";
-export const SITE_NAME = "ATS Checker";
+import { SITE_NAME, SITE_URL } from "./site";
 
 type PageText = { title: string; description: string };
 

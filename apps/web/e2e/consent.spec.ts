@@ -1,4 +1,5 @@
 import { expect, test } from "./site";
+import { SITE_URL } from "../src/lib/site";
 
 const QUESTION = "Can we count your visit?";
 
@@ -32,7 +33,7 @@ test("deletes the cookies when consent is withdrawn", async ({ page, context }) 
   const question = page.getByRole("region", { name: QUESTION });
   await question.getByRole("button", { name: "Accept" }).click();
   // Google Analytics itself is not loaded here, so its cookie is set by hand
-  await context.addCookies([{ name: "_ga", value: "1", domain: ".burcuxx.github.io", path: "/" }]);
+  await context.addCookies([{ name: "_ga", value: "1", domain: `.${new URL(SITE_URL).hostname}`, path: "/" }]);
 
   await page.getByRole("button", { name: "Cookie settings" }).click();
   await expect(question).toBeFocused();

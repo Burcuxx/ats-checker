@@ -1,5 +1,5 @@
 import type { AnalysisResult } from "@/lib/analyzer";
-import { SITE_NAME, SITE_URL } from "@/lib/metadata";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 const MEASUREMENT_ID = "G-9NHKMPF2E1";
 /** Other projects on the same domain have their own _ga_ cookies, so only these are deleted. */
@@ -18,6 +18,9 @@ declare global {
 function loadScript() {
   // Local and preview copies of the site are not counted
   if (window.gtag || !location.href.startsWith(SITE_URL)) return;
+
+  // The address of a preview contains the token that opens the draft
+  if (location.pathname.includes("/blog/preview/")) return;
 
   const dataLayer: unknown[] = (window.dataLayer ??= []);
   window.gtag = function () {

@@ -1,5 +1,5 @@
 import type { DegreeLevel, LanguageKey, SectionId } from "@/lib/analyzer";
-import { formatDate, formatDecimal, formatFileSize, formatPercent, reportFileName, shortList } from "./format";
+import { formatDate, formatDecimal, formatFileSize, formatPercent, plural, reportFileName, shortList } from "./format";
 import type { ReportMessages } from "./types";
 
 const SECTIONS: Record<SectionId, string> = {
@@ -47,8 +47,6 @@ const LANGUAGES: Record<LanguageKey, string> = {
 
 const MISSING_REQUIREMENT =
   "The ad asks for this but it wasn't found in your CV. If you meet it, state it clearly; ATS filters and recruiters often screen on it.";
-
-const plural = (count: number, one: string, many = `${one}s`) => `${count} ${count === 1 ? one : many}`;
 
 const experienceShown = (found: number) =>
   `Your CV dates show about ${formatDecimal(found)} ${found === 1 ? "year" : "years"}.`;

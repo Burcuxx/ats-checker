@@ -1,5 +1,5 @@
 import { beforeEach, expect, it, vi } from "vitest";
-import { SITE_URL } from "@/lib/metadata";
+import { SITE_URL } from "@/lib/site";
 
 let saved: Map<string, string>;
 let cookieWrites: string[];
@@ -93,9 +93,9 @@ it("stops counting and deletes only its own cookies when consent is withdrawn", 
   expect(window["ga-disable-G-9NHKMPF2E1"]).toBe(true);
   expect(cookieWrites).toEqual([
     "_ga=; max-age=0; path=/",
-    "_ga=; max-age=0; path=/; domain=burcuxx.github.io",
+    `_ga=; max-age=0; path=/; domain=${new URL(SITE_URL).hostname}`,
     "_ga_9NHKMPF2E1=; max-age=0; path=/",
-    "_ga_9NHKMPF2E1=; max-age=0; path=/; domain=burcuxx.github.io",
+    `_ga_9NHKMPF2E1=; max-age=0; path=/; domain=${new URL(SITE_URL).hostname}`,
   ]);
 });
 
@@ -113,4 +113,10 @@ it("sends nothing from the CV with a scan", async () => {
 
   const event = Array.from(window.dataLayer?.at(-1) as ArrayLike<unknown>);
   expect(event).toEqual(["event", "cv_analyzed", { file_type: "pdf", has_job_ad: false, score_band: expect.any(Number) }]);
+});
+
+it("does not count the preview of a draft, whose address is secret", async () => {
+  const { setAnalyticsEnabled } = await load(`${SITE_URL}/blog/preview/abc/?token=secret`);
+  setAnalyticsEnabled(true);
+  expect(scripts).toHaveLength(0);
 });
