@@ -1,5 +1,9 @@
+import Link from "next/link";
 import type { ComponentProps } from "react";
 import { cn } from "@/lib/cn";
+
+const base =
+  "inline-flex cursor-pointer items-center justify-center gap-2 font-semibold transition duration-150 ease-out-soft";
 
 const variants = {
   primary:
@@ -29,7 +33,7 @@ export function Button({
       aria-disabled={loading || undefined}
       aria-busy={loading || undefined}
       className={cn(
-        "inline-flex cursor-pointer items-center justify-center gap-2 font-semibold transition duration-150 ease-out-soft",
+        base,
         "active:enabled:scale-97 disabled:cursor-not-allowed disabled:opacity-45 aria-disabled:cursor-progress aria-disabled:opacity-70",
         variants[variant],
         className,
@@ -42,4 +46,9 @@ export function Button({
       {children}
     </button>
   );
+}
+
+/** Looks like the primary button, but goes to another page. */
+export function ButtonLink({ className, ...props }: ComponentProps<typeof Link>) {
+  return <Link className={cn(base, variants.primary, "hover:-translate-y-px active:scale-97", className)} {...props} />;
 }

@@ -3,7 +3,8 @@ import { AtsSteps } from "@/components/home/AtsSteps";
 import { Faq } from "@/components/home/Faq";
 import { Hero } from "@/components/home/Hero";
 import { StructuredData } from "@/components/StructuredData";
-import { pageMetadata, SITE_NAME, SITE_URL } from "@/lib/metadata";
+import { pageMetadata } from "@/lib/metadata";
+import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { messages } from "@/messages";
 
 export const metadata = pageMetadata("/", messages.meta);

@@ -1,7 +1,7 @@
 import { existsSync, statSync } from "node:fs";
 import { join } from "node:path";
 import { test as base, type Page } from "@playwright/test";
-import { SITE_URL } from "../src/lib/metadata";
+import { BASE_PATH, SITE_URL } from "../src/lib/site";
 
 const SITE_FILES = join(__dirname, "../out");
 
@@ -19,7 +19,7 @@ async function serveSite(page: Page): Promise<URL[]> {
       outsideRequests.push(url);
       return route.fulfill({ contentType: "text/javascript", body: "" });
     }
-    const path = join(SITE_FILES, decodeURIComponent(url.pathname.slice(new URL(SITE_URL).pathname.length)));
+    const path = join(SITE_FILES, decodeURIComponent(url.pathname.slice(BASE_PATH.length)));
     if (!existsSync(path)) return route.fulfill({ status: 404 });
     return route.fulfill({ path: statSync(path).isDirectory() ? join(path, "index.html") : path });
   });

@@ -3,6 +3,7 @@ import { Badge } from "@/components/ui/Badge";
 import { Card } from "@/components/ui/Card";
 import { CheckIcon } from "@/components/ui/icons";
 import { Notice } from "@/components/ui/Notice";
+import { TextButton } from "@/components/ui/TextLink";
 import { describeCheck, describeFix, type ReportMessages } from "@/messages/report";
 import type { Check, Fix } from "@/lib/analyzer";
 import { cn } from "@/lib/cn";
@@ -85,13 +86,9 @@ export function ActionPlan({ fixes, checks, messages, onShowTab }: ActionPlanPro
                     <h4 className="text-[15px] font-bold">{text.title}</h4>
                     <p className="mt-0.5 text-sm text-muted">{text.detail}</p>
                     {linkedTab && (
-                      <button
-                        type="button"
-                        onClick={() => onShowTab(linkedTab)}
-                        className="touch-target mt-1.5 cursor-pointer text-sm font-semibold text-primary hover:underline print:hidden"
-                      >
+                      <TextButton onClick={() => onShowTab(linkedTab)} className="mt-1.5 text-sm print:hidden">
                         {linkTexts[linkedTab]} <span aria-hidden="true">→</span>
-                      </button>
+                      </TextButton>
                     )}
                   </div>
                 </li>

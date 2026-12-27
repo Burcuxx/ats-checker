@@ -132,6 +132,14 @@ function findOtherTerms(jobAd: string, terms: Term[]): string[] {
   return [...names].slice(0, MAX_OTHER_TERMS);
 }
 
+/** The known skills that a text names and the CV does not. */
+export function skillsMissingFrom(cvText: string, text: string): string[] {
+  const foldedCv = fold(cvText);
+  return knownSkills(fold(text))
+    .filter(({ formsInCv }) => !formsInCv(foldedCv).length)
+    .map(({ name }) => name);
+}
+
 /** `cvForms` are the words of the CV that count as found keywords, folded. */
 export function matchKeywords(jobAd: string, cvText: string): KeywordMatch & { cvForms: string[] } {
   const foldedCv = fold(cvText);

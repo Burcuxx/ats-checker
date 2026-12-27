@@ -1,5 +1,6 @@
-import Link from "next/link";
 import { Card } from "@/components/ui/Card";
+import { PageTitle } from "@/components/ui/PageTitle";
+import { TextLink } from "@/components/ui/TextLink";
 import { pageMetadata } from "@/lib/metadata";
 import { privacyPolicy } from "@/messages/privacy";
 
@@ -9,9 +10,7 @@ export default function PrivacyPage() {
   return (
     <main className="mx-auto max-w-[760px] px-4 pt-6 pb-8">
       <Card className="text-base leading-[1.65] text-muted max-sm:p-5 sm:p-7 [&_a]:text-primary [&_a]:underline [&_a]:underline-offset-2 [&_strong]:font-semibold [&_strong]:text-ink">
-        <h1 className="mb-1.5 text-[clamp(28px,5vw,38px)] leading-[1.15] font-extrabold tracking-[-0.02em] text-ink">
-          {privacyPolicy.title}
-        </h1>
+        <PageTitle className="mb-1.5 text-ink">{privacyPolicy.title}</PageTitle>
         <p className="text-sm">{privacyPolicy.updated}</p>
 
         <div className="mt-5 rounded-xl bg-primary-soft px-4.5 py-4 text-ink">
@@ -32,12 +31,9 @@ export default function PrivacyPage() {
           </section>
         ))}
       </Card>
-      <Link
-        href="/"
-        className="touch-target mt-6 inline-block font-semibold text-primary hover:underline print:hidden"
-      >
+      <TextLink href="/" className="mt-6 inline-block print:hidden">
         {privacyPolicy.openChecker}
-      </Link>
+      </TextLink>
     </main>
   );
 }
