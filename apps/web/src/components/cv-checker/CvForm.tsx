@@ -16,6 +16,7 @@ export type CvSubmission = { cv: File | string; jobAd: string };
 
 type CvFormProps = {
   messages: Messages["form"];
+  jobAdRequired?: boolean;
   isScanning: boolean;
   error: ScanErrorCode | null;
   /** Called when another file or source is chosen, not while text is being edited. */
@@ -27,7 +28,7 @@ type CvFormProps = {
 const FIELD_HEADER = "mb-2.5 flex h-10 items-center justify-between gap-2.5 text-[15px] font-bold";
 const FIELD_HEIGHT = "h-52";
 
-export function CvForm({ messages, isScanning, error, onCvChange, onError, onSubmit }: CvFormProps) {
+export function CvForm({ messages, jobAdRequired = false, isScanning, error, onCvChange, onError, onSubmit }: CvFormProps) {
   const id = useId();
   const [source, setSource] = useState<CvSource>("file");
   const [file, setFile] = useState<File | null>(null);
@@ -35,6 +36,7 @@ export function CvForm({ messages, isScanning, error, onCvChange, onError, onSub
   const [jobAd, setJobAd] = useState("");
 
   const cv = source === "file" ? file : cvText.trim() && cvText;
+  const missingHint = !cv ? messages.cvMissingHint : jobAdRequired && !jobAd.trim() ? messages.jobAdMissingHint : null;
 
   function selectFile(selected: File) {
     if (!isSupportedCvFile(selected.name)) {
@@ -53,7 +55,7 @@ export function CvForm({ messages, isScanning, error, onCvChange, onError, onSub
 
   function handleSubmit(event: FormEvent) {
     event.preventDefault();
-    if (cv && !isScanning) onSubmit({ cv, jobAd });
+    if (cv && !missingHint && !isScanning) onSubmit({ cv, jobAd });
   }
 
   const overlay = isScanning && <ScanOverlay />;
@@ -111,7 +113,7 @@ export function CvForm({ messages, isScanning, error, onCvChange, onError, onSub
           <div className="min-w-0">
             <div className={FIELD_HEADER}>
               <label htmlFor={`${id}-job-ad`}>{messages.jobAdLabel}</label>
-              <span className="text-[13px] font-medium text-faint">{messages.optional}</span>
+              {!jobAdRequired && <span className="text-[13px] font-medium text-faint">{messages.optional}</span>}
             </div>
             <Textarea
               id={`${id}-job-ad`}
@@ -128,10 +130,10 @@ export function CvForm({ messages, isScanning, error, onCvChange, onError, onSub
         </fieldset>
 
         <div className="mt-5 flex flex-wrap items-center gap-3.5">
-          <Button type="submit" disabled={!cv} loading={isScanning} className="max-sm:w-full">
+          <Button type="submit" disabled={missingHint !== null} loading={isScanning} className="max-sm:w-full">
             {isScanning ? messages.submitting : messages.submit}
           </Button>
-          <p className="text-sm text-muted">{cv ? messages.submitHint : messages.cvMissingHint}</p>
+          <p className="text-sm text-muted">{missingHint ?? messages.submitHint}</p>
         </div>
       </form>
     </Card>

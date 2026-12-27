@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import { flushSync } from "react-dom";
+import { TailorCard } from "@/components/ai/TailorCard";
 import { Notice } from "@/components/ui/Notice";
 import { Tabs } from "@/components/ui/Tabs";
 import type { ReportMessages } from "@/messages/report";
-import { buildActionPlan, type AnalysisResult } from "@/lib/analyzer";
+import { buildActionPlan } from "@/lib/analyzer";
+import { WITH_SERVER } from "@/lib/features";
 import { prefersReducedMotion } from "@/lib/motion";
+import type { Scan } from "@/lib/scan-session";
 import { ActionPlan } from "./ActionPlan";
 import { AtsView } from "./AtsView";
 import { Bullets } from "./Bullets";
@@ -14,13 +17,14 @@ import { ScoreCard } from "./ScoreCard";
 
 type ReportTab = "plan" | "jobMatch" | "bullets" | "atsView";
 
-type ReportProps = { result: AnalysisResult; messages: ReportMessages };
+type ReportProps = { scan: Scan; messages: ReportMessages };
 
 function scrollTo(element: HTMLElement | null) {
   element?.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth" });
 }
 
-export function Report({ result, messages }: ReportProps) {
+export function Report({ scan, messages }: ReportProps) {
+  const { result } = scan;
   const { checks, bullets, isEnglish, keywords, requirements } = result;
   const [tab, setTab] = useState<ReportTab>("plan");
   const [scannedAt] = useState(() => new Date()); // Every scan mounts a new report
@@ -65,6 +69,7 @@ export function Report({ result, messages }: ReportProps) {
           </div>
         )}
         <ScoreCard result={result} messages={messages} />
+        {WITH_SERVER && scan.jobAd.trim() && <TailorCard scan={scan} />}
       </section>
       <section ref={tabsRef} aria-label={messages.tabs.label} className="mt-7 scroll-mt-20">
         <Tabs

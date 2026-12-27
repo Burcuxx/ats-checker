@@ -1,23 +1,56 @@
+import { WITH_SERVER } from "@/lib/features";
+
 const CONTACT_URL = "https://github.com/Burcuxx/ats-checker/issues";
 const GITHUB_PRIVACY_URL =
   "https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement";
+const ANTHROPIC_PRIVACY_URL = "https://privacy.claude.com";
 const GOOGLE_PRIVACY_URL = "https://policies.google.com/privacy";
 const MALTA_DATA_PROTECTION_URL = "https://idpc.org.mt";
+
+const aiTools = {
+  title: "AI suggestions and cover letters, only with your consent",
+  body: (
+    <>
+      <p>
+        If you ask for suggestions or a cover letter, we first ask for your consent. Your browser then removes email
+        addresses, phone numbers and links from the text of your CV and sends the rest, the job ad and anything you write
+        about why you want the job to our server. Your name, employers and education stay in the text. Leave out details
+        you do not want to share, such as your health or religion.
+      </p>
+      <p>
+        Our server passes the text to <strong>Anthropic</strong>, whose AI model Claude writes the answer. We do not
+        store or log your text or the answer. Anthropic normally deletes both within 30 days and does not use them to
+        train its models; it can keep them longer when the law requires it or when its safety systems report misuse. See
+        the <a href={ANTHROPIC_PRIVACY_URL}>Anthropic privacy center</a>.
+      </p>
+      <p>
+        <strong>Legal basis:</strong> your consent (Article 6(1)(a) GDPR), which counts until you close or reload the
+        page. Anthropic may process the text in the United States.
+      </p>
+    </>
+  ),
+};
 
 export const privacyPolicy = {
   meta: {
     title: "Privacy Policy | ATS Checker",
-    description:
-      "How ATS Checker handles your data: your CV is read only in your browser and never uploaded. No account, and analytics only with your consent.",
+    description: `How ATS Checker handles your data: your file is read in your browser and never uploaded. No account, and analytics ${WITH_SERVER ? "and AI tools " : ""}only with your consent.`,
   },
   title: "Privacy policy",
-  updated: "Last updated: December 26, 2026",
+  updated: "Last updated: December 27, 2026",
   summaryTitle: "In short",
   summary: [
     <>
-      Your CV and the job ad are read <strong>only in your browser</strong>. They are never uploaded, and nobody else
-      sees them.
+      The scan reads your CV and the job ad <strong>only in your browser</strong>. Your file is never uploaded.
     </>,
+    ...(WITH_SERVER
+      ? [
+          <>
+            The AI tools send the <strong>text</strong> of your CV and the job ad to our AI provider, and only{" "}
+            <strong>after you agree</strong>.
+          </>,
+        ]
+      : []),
     <>There is no account to create.</>,
     <>
       Google Analytics counts visits <strong>only if you accept it</strong>. You can change your choice any time with
@@ -37,13 +70,13 @@ export const privacyPolicy = {
       ),
     },
     {
-      title: "Your CV and the job ad",
+      title: "Scanning your CV",
       body: (
         <>
           <p>
             When you upload a CV (PDF, DOCX or TXT), paste text or add a job ad, everything is read and checked on your
-            own device, inside your browser. The file and its contents are <strong>not sent to any server</strong>, we
-            don&apos;t keep a copy, and they are not shared with anyone.
+            own device, inside your browser. The scan does <strong>not send the file or its contents to any server</strong>,
+            and we don&apos;t keep a copy.
           </p>
           <p>
             If you save the report as a PDF, your browser creates that file too. It is kept only where you save it.
@@ -51,6 +84,7 @@ export const privacyPolicy = {
         </>
       ),
     },
+    ...(WITH_SERVER ? [aiTools] : []),
     {
       title: "Information stored in your browser",
       body: (
@@ -109,7 +143,7 @@ export const privacyPolicy = {
         <>
           <p>
             Under the GDPR you can ask to access, correct or delete your personal data, restrict or object to its use,
-            and receive a copy of it. You can also withdraw your consent. We don&apos;t receive your CV and there are no
+            and receive a copy of it. You can also withdraw your consent. We don&apos;t store your CV and there are no
             accounts, so at most we hold the Google Analytics data described above.
           </p>
           <p>

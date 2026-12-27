@@ -1,13 +1,18 @@
-/** Every text of the site, except the report and the privacy policy. */
+import { WITH_SERVER } from "@/lib/features";
+
+/** Every text of the site, except the report, the AI tools and the privacy policy. */
 export const messages = {
   brand: "ATS Checker",
   meta: {
     title: "Free ATS CV Checker & Resume Scanner | Check Your CV Online",
     description:
-      "Free ATS CV checker and resume scanner. Upload your CV to get an ATS score, a prioritised list of fixes, weak bullets to rewrite and keyword matching against the job ad. Runs in your browser; your file is never uploaded.",
+      "Free ATS CV checker and resume scanner. Upload your CV to get an ATS score, a prioritised list of fixes, weak bullets to rewrite and keyword matching against the job ad. The scan runs in your browser; your file is never uploaded.",
   },
   header: {
-    privacy: "Your file never leaves your device",
+    nav: "Main",
+    coverLetter: "Cover letter",
+    blog: "Blog",
+    privacy: "Your file is never uploaded",
     theme: "Theme",
     themes: { system: "System", light: "Light", dark: "Dark" },
   },
@@ -17,12 +22,13 @@ export const messages = {
     openChecker: "Open the CV checker",
   },
   hero: {
-    eyebrow: "Free · No sign-up · Your file never leaves your device",
+    eyebrow: "Free · No sign-up · Your file is never uploaded",
     titleStart: "Will your CV",
     titleHighlight: "pass the ATS?",
     description:
       "Drop in your CV and, if you like, the job ad. In a few seconds you'll see how hiring software reads it, where it trips up and which keywords you're missing.",
   },
+  scanSummary: { cv: "CV", pastedCv: "Pasted text", jobAd: "Job ad", change: "Change" },
   form: {
     cvLabel: "Your CV",
     sourceLabel: "How to add your CV",
@@ -39,6 +45,7 @@ export const messages = {
     submit: "Scan my CV",
     submitting: "Scanning",
     cvMissingHint: "Add your CV first.",
+    jobAdMissingHint: "Add the job ad too.",
     submitHint: "Takes a few seconds.",
     errors: {
       unsupportedType: "This file type is not supported. Use PDF, DOCX or TXT (save .doc files as .docx).",
@@ -79,7 +86,10 @@ export const messages = {
       privacy: {
         question: "Where does my CV go?",
         answer:
-          "Nowhere. Your browser reads and checks the file on your own device. It is never uploaded, and we don't keep a copy. The same goes for the job ad.",
+          "The scan happens on your own device: your browser reads and checks the file, which is never uploaded. The same goes for the job ad." +
+          (WITH_SERVER
+            ? " Only if you use the AI suggestions or the cover letter do we send the text to our AI provider, and we ask you first. We don't keep a copy."
+            : " We don't keep a copy."),
       },
       ats: {
         question: "What exactly is an ATS?",
@@ -112,7 +122,7 @@ export const messages = {
   cookies: {
     title: "Can we count your visit?",
     description:
-      "With your consent, Google Analytics uses cookies to show us how the site is used. Your CV and the job ad are never sent.",
+      "With your consent, Google Analytics uses cookies to show us how the site is used. Your CV and the job ad are never sent to Google.",
     reject: "Reject",
     accept: "Accept",
   },
