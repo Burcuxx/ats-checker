@@ -10,6 +10,8 @@ import { messages } from "@/messages";
 import "@/styles/global.css";
 
 export const metadata: Metadata = {
+  // Until the launch. Not blocked in robots.txt: a search engine has to open a page to see that it must not show it
+  robots: { index: false, follow: false },
   // Proves to Google Search Console that the site is ours
   verification: { google: "uUaS4BZwlAY_aWEUckw8NcOovejV74Kpla5rJY9CVew" },
 };
